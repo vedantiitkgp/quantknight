@@ -1,110 +1,10 @@
 {
   "total_capital": 150000.0,
-  "cash": 113248.14,
+  "cash": 62286.23,
   "total_equity": 135141.84,
-  "cumulative_pnl": -14858.16,
-  "as_of": "2026-12-02T13:00:55.511235",
+  "cumulative_pnl": -16585.13,
+  "as_of": "2026-12-02T14:30:13.251474",
   "positions": [
-    {
-      "symbol": "CNC",
-      "direction": "LONG",
-      "trade_type": "swing",
-      "shares": 23,
-      "entry_price": 65.52,
-      "stop_loss": 65.52,
-      "target": 72.59,
-      "entry_date": "2026-09-11",
-      "entry_time": "18:25",
-      "composite_score": 68.19956140350877,
-      "verdict": "WATCH",
-      "reason": "RSI_PULLBACK setup, score 68.2, RSI 51, EPS growth 531%",
-      "bull_thesis": "",
-      "bear_risks": "",
-      "full_memo": "",
-      "full_news": [
-        {
-          "headline": "Can UnitedHealth's AI Strategy Strengthen Optum Insight's Growth?",
-          "summary": "UNH is investing nearly $1.5B in AI to expand Optum Insight's software offerings, boost efficiency and unlock new growth opportunities.",
-          "sentiment": 0.934,
-          "source": "Finnhub",
-          "published": "2026-09-09",
-          "url": "https://finnhub.io/api/news?id=40dfd9205ae43e624ebad1b59d50330d3017274c720b1d7abe70d6b8ef8c5fe4"
-        },
-        {
-          "headline": "4 Stocks Trading Near 52-Week High With Room to Rise Further",
-          "summary": "Investors target stocks that have been on a bullish run. Stocks like PRAA, CNC, BILL and PARR are seeing price strength, and the momentum is likely to continue.",
-          "sentiment": 0.926,
-          "source": "Finnhub",
-          "published": "2026-09-04",
-          "url": "https://finnhub.io/api/news?id=603415c02c6c7ced31f6ff5bd5533b85634c1b7ddd2b168b9894d3b58bf62c7b"
-        },
-        {
-          "headline": "Fill the Gap: More Affordable Homes on the Way for Stanislaus County Residents thanks to Health Net's $2 Million Investment",
-          "summary": "Health Net, one of California's most experienced Medi-Cal managed care health plans and company of Centene Corporation (NYSE: CNC), today announced a $2 million investment in Stanislaus Equity Partners, Inc. (STEP) to help more residents access safe,",
-          "sentiment": 0.898,
-          "source": "Finnhub",
-          "published": "2026-09-09",
-          "url": "https://finnhub.io/api/news?id=716a477e85aee84e071b9857434959bf3beca714ce5202aae516e74d713da3b5"
-        },
-        {
-          "headline": "Centene: Rapid Earnings Recovery And Momentum",
-          "summary": "Centene has had rapid earnings recovery, improved margins with HBR, decent value, and a crazy cash turnaround. Read why CNC stock is a Buy.",
-          "sentiment": 0.882,
-          "source": "Finnhub",
-          "published": "2026-09-09",
-          "url": "https://finnhub.io/api/news?id=1feec01bcd36a02b023236a9fc2c5768c7f455ce4ab8065d15beafff0510ddc5"
-        },
-        {
-          "headline": "Wealthfront, Orchestra Biomed, AeroVironment And Other Big Stocks Moving Higher On Thursday",
-          "summary": "U.S. stocks fell, but Wealthfront surged 6.6% after beating Q2 earnings and revenue estimates; Orchestra Biomed, Clover Health and AeroVironment also rose.",
-          "sentiment": 0.869,
-          "source": "Finnhub",
-          "published": "2026-09-10",
-          "url": "https://finnhub.io/api/news?id=614e0a94a502d46931d636e055743b9d653ac8057922cf1cbd6994c8f60b4d0b"
-        },
-        {
-          "headline": "Buy 5 Top-Ranked Undervalued Stocks to Enhance Your Portfolio Returns",
-          "summary": "SMCI, ADM, ALL, CNC and AVT are five undervalued stocks with strong estimate revisions and growth prospects that could offer more upside in 2026.",
-          "sentiment": 0.861,
-          "source": "Finnhub",
-          "published": "2026-09-08",
-          "url": "https://finnhub.io/api/news?id=1e9791b2af29a999a315316b237abbbe0bdfa7123294cb795460208627440e1f"
-        },
-        {
-          "headline": "Can Centene's Medicare Advantage Strategy Unlock Better Margins?",
-          "summary": "CNC is set to reshape its Medicare Advantage business around dual-eligible members and a simpler footprint to drive margin recovery.",
-          "sentiment": 0.857,
-          "source": "Finnhub",
-          "published": "2026-09-11",
-          "url": "https://finnhub.io/api/news?id=8005a02c755811a9a0a209f2f5677afb24b48c9bf148a5123db5ea187fd45728"
-        },
-        {
-          "headline": "Centene Stock: Is CNC Outperforming the Healthcare Sector?",
-          "summary": "Centene has outpaced the healthcare sector, and analysts remain moderately optimistic about the stock\u2019s outlook.",
-          "sentiment": 0.801,
-          "source": "Finnhub",
-          "published": "2026-09-10",
-          "url": "https://finnhub.io/api/news?id=abb9955d1ba012d2d404487b775923eeb260a225064ea98f155c4422409cebbc"
-        },
-        {
-          "headline": "Fidelis Care Opens Here for Your Health Maternal Health Grant Applications to Providers and Organizations",
-          "summary": "Fidelis Care, a statewide health plan with more than two million members in New York State and a Centene Corporation company, has opened applications for up to $140,000 in Here for Your Health maternal health grants. The grants aim to support healthc",
-          "sentiment": 0.745,
-          "source": "Finnhub",
-          "published": "2026-09-08",
-          "url": "https://finnhub.io/api/news?id=ae977af59da3588f35e1eeefcb1ed257c12b710513360d5bb7e47794187db817"
-        },
-        {
-          "headline": "Q2 Earnings Highs And Lows: Centene (NYSE:CNC) Vs The Rest Of The Health Insurance Providers Stocks",
-          "summary": "As the Q2 earnings season comes to a close, it\u2019s time to take stock of this quarter\u2019s best and worst performers in the health insurance providers industry, including Centene (NYSE:CNC) and its peers.",
-          "sentiment": -0.717,
-          "source": "Finnhub",
-          "published": "2026-09-08",
-          "url": "https://finnhub.io/api/news?id=22345f8d1ad854be60116f72739f2b637ddeeeee5cc5e22acf3280b0a30c79f9"
-        }
-      ],
-      "current_price": 63.83
-    },
     {
       "symbol": "NUE",
       "direction": "LONG",
@@ -390,204 +290,922 @@
       "current_price": 84.35
     },
     {
-      "symbol": "MSFT",
+      "symbol": "APA",
+      "direction": "LONG",
+      "trade_type": "swing",
+      "shares": 141,
+      "entry_price": 47.6,
+      "stop_loss": 44.25,
+      "target": 52.63,
+      "entry_date": "2026-12-02",
+      "entry_time": "14:30",
+      "composite_score": 76.958984375,
+      "verdict": "WATCH",
+      "reason": "SEPA_PULLBACK setup, score 77.0, RSI 55, EPS growth 240%",
+      "bull_thesis": "",
+      "bear_risks": "",
+      "full_memo": "",
+      "full_news": [
+        {
+          "headline": "APA (APA) Upgrade Puts Its Fair Value Back In Focus",
+          "summary": "APA (APA) recently drew fresh attention after Zacks upgraded the stock to a Rank #1 Strong Buy, citing higher earnings estimates and a value score that points to potentially attractive pricing for patient investors. At a share price of $46.10, APA ha",
+          "sentiment": -0.95,
+          "source": "Finnhub",
+          "published": "2026-11-29",
+          "url": "https://finnhub.io/api/news?id=986c515d56110f67b4dacafbfc3a847f79b7345289e51399bec5328f99097086"
+        },
+        {
+          "headline": "Can APA's Permian Efficiency Gains Fuel Stronger Cash Flows?",
+          "summary": "APA's improving Permian efficiency, lower development costs and resilient oil production strengthen its cash flow outlook and enhance financial flexibility.",
+          "sentiment": 0.943,
+          "source": "Finnhub",
+          "published": "2026-12-01",
+          "url": "https://finnhub.io/api/news?id=eba70dfb43e4c0e4360cb5508f866137e1baf41c981ce23b4bc7de26291dc1e9"
+        },
+        {
+          "headline": "All You Need to Know About APA (APA) Rating Upgrade to Strong Buy",
+          "summary": "APA (APA) might move higher on growing optimism about its earnings prospects, which is reflected by its upgrade to a Zacks Rank #1 (Strong Buy).",
+          "sentiment": 0.938,
+          "source": "Finnhub",
+          "published": "2026-11-27",
+          "url": "https://finnhub.io/api/news?id=eb94fdaa8d5f5cbb4e5b627519c8d8acb549b4ad9a09fb760c7a4f6d31e8a60e"
+        },
+        {
+          "headline": "BP & Iberdrola Start a 25-MW Green Hydrogen Plant in Spain",
+          "summary": "BP advances its lower-carbon investment strategy with Spain's largest operating green hydrogen plant, aiming for lower carbon costs and refinery competitiveness.",
+          "sentiment": 0.931,
+          "source": "Finnhub",
+          "published": "2026-11-30",
+          "url": "https://finnhub.io/api/news?id=7af6e6c36e7b563e3cf00fcb1a7b44520b92158a5ba39facdb61037302d1a59f"
+        },
+        {
+          "headline": "Raymond James Maintains Outperform on APA, Lowers Price Target to $55",
+          "summary": "Raymond James  analyst John Freeman   maintains APA (NASDAQ:APA) with a Outperform and lowers the price target from $58 to $55.",
+          "sentiment": -0.89,
+          "source": "Finnhub",
+          "published": "2026-11-30",
+          "url": "https://finnhub.io/api/news?id=d9a2ec0c735cd55c087fd4ec84cfa1ae8ef4b4e2cc74c165440c897b04b9668b"
+        },
+        {
+          "headline": "Permian Efficiency and Buybacks Lifed APA Corporation (APA) in Q3",
+          "summary": "Hotchkis & Wiley, an investment management company, released its third-quarter 2026 investor letter for the \u201cLarge Cap Fundamental Value Strategy.\u201d The letter can be downloaded here. The portfolio returned 3.64% (net) in Q3 2026, outperforming the Ru",
+          "sentiment": 0.871,
+          "source": "Finnhub",
+          "published": "2026-11-30",
+          "url": "https://finnhub.io/api/news?id=391bf92cf440d60d2204b395568b5d3566ddc372a9db2ff7fc78a63aae17f3ea"
+        },
+        {
+          "headline": "Is APA (APA) Worth More Than Its Share Price Suggests?",
+          "summary": "APA Corporation has delivered a powerful multi\u2011year run, and that kind of price climb naturally raises a question about what its current valuation really reflects. With cash generation in focus, the issue is whether the stock price lines up with the",
+          "sentiment": 0.85,
+          "source": "Finnhub",
+          "published": "2026-11-29",
+          "url": "https://finnhub.io/api/news?id=a6952ccf33afff110ec348fe9334607daf20629902e5545f486177d63fb609cc"
+        },
+        {
+          "headline": "APA Is Up 90%, But The Story Isn't Finished",
+          "summary": "APA spent much of the past year releasing upbeat earnings, lifting free cash flow guidance, and stepping up buybacks, even as its share price swung sharply around geopolitical headlines and gas curtailments. For APA shareholders, the return over the",
+          "sentiment": 0.745,
+          "source": "Finnhub",
+          "published": "2026-11-30",
+          "url": "https://finnhub.io/api/news?id=5da11d3fb88497b09e30ed6666d35e32b35d574b68164ee5358bb55e2dfff575"
+        },
+        {
+          "headline": "How Strong Buy Upgrade Will Impact APA Stock Investors",
+          "summary": "APA Corporation has been highlighted for rising earnings estimates and a value profile supported by lower P/E, P/B, and P/S ratios relative to peers. The combination of stronger earnings expectations and an assessment that APA may be undervalued puts",
+          "sentiment": 0.631,
+          "source": "Finnhub",
+          "published": "2026-11-29",
+          "url": "https://finnhub.io/api/news?id=95b45de88ace59fdd847e6ec2ec828bfb2e3269a6f573ea38d4d34d446ce9a12"
+        },
+        {
+          "headline": "Is APA (APA) Stock Outpacing Its Oils-Energy Peers This Year?",
+          "summary": "Here is how APA (APA) and Permian Resources (PR) have performed compared to their sector so far this year.",
+          "sentiment": 0.404,
+          "source": "Finnhub",
+          "published": "2026-11-30",
+          "url": "https://finnhub.io/api/news?id=2892e2c0662ec2e15604396f228e6eeed11e025b21a5e4a47889e43ecf39dfa1"
+        }
+      ]
+    },
+    {
+      "symbol": "EOG",
+      "direction": "LONG",
+      "trade_type": "swing",
+      "shares": 44,
+      "entry_price": 152.65,
+      "stop_loss": 144.36,
+      "target": 165.08,
+      "entry_date": "2026-12-02",
+      "entry_time": "14:30",
+      "composite_score": 72.41703464673914,
+      "verdict": "WATCH",
+      "reason": "RSI_PULLBACK setup, score 72.4, RSI 52, EPS growth 89%",
+      "bull_thesis": "",
+      "bear_risks": "",
+      "full_memo": "",
+      "full_news": [
+        {
+          "headline": "Saipem's $650M Aramco Deal Strengthens Offshore Growth Prospects",
+          "summary": "SAPMF's $650M Aramco contract wins across five Saudi offshore oilfields reinforce its engineering and construction focus, strengthening its growth prospects.",
+          "sentiment": 0.94,
+          "source": "Finnhub",
+          "published": "2026-11-26",
+          "url": "https://finnhub.io/api/news?id=f649f8fe2c326e221c6721d1dd8f12839d4c35c5904ebfa1e44a3d4ff814ca44"
+        },
+        {
+          "headline": "Favorable Crude Oil Outlook: What Lies Ahead for COP, EOG & FANG?",
+          "summary": "Favorable crude prices are boosting COP, EOG and FANG, supporting stronger margins, free cash flow and growth opportunities across their portfolios.",
+          "sentiment": 0.938,
+          "source": "Finnhub",
+          "published": "2026-11-25",
+          "url": "https://finnhub.io/api/news?id=abe02cfb2d039a1d56882fca47a2c594a56954695a978e4c14819b43b7557cdd"
+        },
+        {
+          "headline": "Oil Prices Remain High: Boon for ConocoPhillips' Energy Operations?",
+          "summary": "COP stands to benefit from high oil prices, supported by its extensive U.S. assets. Can XOM and EOG gain too?",
+          "sentiment": 0.92,
+          "source": "Finnhub",
+          "published": "2026-11-30",
+          "url": "https://finnhub.io/api/news?id=840344fd8d5dd94a42569a33ba79d2d1f06af37c9457ac67dbace2187b6d82fb"
+        },
+        {
+          "headline": "EOG Resources: Still A Solid Growth And Income Idea",
+          "summary": "The bull case for EOG Resources: low-cost acreage and a strong balance sheet support its growth-and-income appeal at a reasonable P/E.",
+          "sentiment": 0.899,
+          "source": "Finnhub",
+          "published": "2026-11-29",
+          "url": "https://finnhub.io/api/news?id=564c85a37399182747ada9dad88151aedcba04ad4a6ca26ad094fa1e5739e14f"
+        },
+        {
+          "headline": "Here is Why Growth Investors Should Buy EOG Resources (EOG) Now",
+          "summary": "EOG Resources (EOG) could produce exceptional returns because of its solid growth attributes.",
+          "sentiment": 0.888,
+          "source": "Finnhub",
+          "published": "2026-12-01",
+          "url": "https://finnhub.io/api/news?id=b2caecf922054ec918c9955f508a5cb63b04cb79d79e3a9a0cbf8779f71db883"
+        },
+        {
+          "headline": "Growth Leads Sectors In Monday Trading As Defensives Trail",
+          "summary": "Four sectors are higher and seven are lower in Monday\u2019s regular session, with growth sectors holding two of the top three positions. The leaders are separated rather than clustered, with no single gap clearly standing apart from the other breaks acro",
+          "sentiment": -0.856,
+          "source": "Finnhub",
+          "published": "2026-11-30",
+          "url": "https://finnhub.io/api/news?id=536da3a6e484029fc6eae0d9ba0921ad35efe628fd7b24c7b8bce7db25f22a1d"
+        },
+        {
+          "headline": "Growth Leads Sectors In Tuesday Trading As Defensives Trail",
+          "summary": "Seven sectors are higher and four are lower in Tuesday\u2019s regular session, with growth sectors holding two of the top three positions. The leaders are separated rather than clustered, with Technology and Energy near the top and Communication Services",
+          "sentiment": -0.768,
+          "source": "Finnhub",
+          "published": "2026-12-01",
+          "url": "https://finnhub.io/api/news?id=d7b5b3adc9d4aa506eae42e5783115bc45ff24cb83968818ad7716108d13739b"
+        },
+        {
+          "headline": "Seven OPEC+ Producers End Meeting Without Disclosing 2027 Targets",
+          "summary": "Oil Market Daily News Commentary - Oil traders return Monday to a weekend decision that left the 2027 picture open. According to AP, seven OPEC+ members met by videoconference on Sunday and voiced concern about attacks on energy infrastructure and di",
+          "sentiment": -0.739,
+          "source": "Finnhub",
+          "published": "2026-11-30",
+          "url": "https://finnhub.io/api/news?id=dd9331af41c02055f5425e28f4bda81ddc63e2599c17e6f9c4d04cf481857859"
+        },
+        {
+          "headline": "Earnings Upgrades Could Be A Big Deal For EOG Stock",
+          "summary": "EOG Resources has been added to the Zacks Rank #1 list after analysts raised current year earnings estimates and highlighted its earnings profile across value, momentum, and income lenses. The combination of higher earnings expectations and recogniti",
+          "sentiment": 0.608,
+          "source": "Finnhub",
+          "published": "2026-11-25",
+          "url": "https://finnhub.io/api/news?id=f40e150cf39611815ef515bc3f2e67364a165e1457bea4c481413f9faa6ed7db"
+        },
+        {
+          "headline": "How Many Shares of Devon Energy, EOG Resources or ConocoPhillips Pay $1,000 a Month in Dividends?",
+          "summary": "Key TakeawaysAt today\u2019s prices, $1,000 a month in dividends takes about $401,600 of Devon Energy, $405,700 of EOG Resources or $441,300 of ConocoPhillips. EOG Resources and ConocoPhillips raised their dividends 8% and 11% on Nov.",
+          "sentiment": 0.418,
+          "source": "Finnhub",
+          "published": "2026-11-29",
+          "url": "https://finnhub.io/api/news?id=b553d96fad176f1beb4c3dff738e0177bef6cdda09a6b7727eed7bfe70d98c38"
+        }
+      ]
+    },
+    {
+      "symbol": "HAS",
+      "direction": "LONG",
+      "trade_type": "swing",
+      "shares": 61,
+      "entry_price": 110.7,
+      "stop_loss": 104.24,
+      "target": 120.39,
+      "entry_date": "2026-12-02",
+      "entry_time": "14:30",
+      "composite_score": 71.630859375,
+      "verdict": "WATCH",
+      "reason": "RSI_PULLBACK setup, score 71.6, RSI 45, EPS growth 69%",
+      "bull_thesis": "",
+      "bear_risks": "",
+      "full_memo": "",
+      "full_news": [
+        {
+          "headline": "Jakks Pacific (JAKK) Stock Is Down 5.6% Today Without Company News",
+          "summary": "Jakks Pacific shares fell 5.6% on Wednesday, Nov. 25, with no company-specific news to explain the drop.",
+          "sentiment": -0.968,
+          "source": "Finnhub",
+          "published": "2026-11-25",
+          "url": "https://finnhub.io/api/news?id=6a5a15035b60e289dc1d039e50c7a3104b0ee25e2f888801735c12a215850a9e"
+        },
+        {
+          "headline": "Consumers Showed Up for Black Friday. Wall Street Still Sold Retail Stocks.",
+          "summary": "Shares of retailers like Signet Jewelers and toy makers Mattel and Hasbro ended Tuesday lower despite optimistic retail industry data about holiday weekend sales.",
+          "sentiment": -0.966,
+          "source": "Finnhub",
+          "published": "2026-12-02",
+          "url": "https://finnhub.io/api/news?id=b3f8f492ea1250bbd590adc7c9c3207b23e6d719dbac86cb90ebbf530d5e9d8c"
+        },
+        {
+          "headline": "Jefferies downgrades Mattel to Hold, favors Hasbro and Spin Master",
+          "summary": "Investing.com -- Jefferies downgraded Mattel to Hold with a $14 price target as it took over coverage of the toy sector.",
+          "sentiment": -0.948,
+          "source": "Finnhub",
+          "published": "2026-12-01",
+          "url": "https://finnhub.io/api/news?id=294c2e02ef6746fd83b3b4684d3ff511c11cf5df274936a3eaeae72a69b1406c"
+        },
+        {
+          "headline": "HAS vs. MAT: Which Toy Stock Should Investors Buy Right Now?",
+          "summary": "Hasbro's Magic franchise momentum, upcoming video game launches and improving profitability give it an edge over Mattel amid softer toy demand.",
+          "sentiment": 0.94,
+          "source": "Finnhub",
+          "published": "2026-11-25",
+          "url": "https://finnhub.io/api/news?id=24d16ea57c3548aab1b5956b63c0ba2fed7f668404bc13ece18f7ab339ed6bcf"
+        },
+        {
+          "headline": "Is Raised Full Year Guidance Altering The Investment Case For Hasbro (HAS)?",
+          "summary": "Hasbro recently raised its full year guidance after reporting 15% revenue growth, led by a 31% increase in its high margin Wizards and Digital Gaming segment. The sharper contribution from Wizards and digital titles highlights how earnings are leanin",
+          "sentiment": 0.932,
+          "source": "Finnhub",
+          "published": "2026-11-26",
+          "url": "https://finnhub.io/api/news?id=1978c175a0ad97df58ef3f7bcd68f1f0010215b5ef967f3c1555e333ee0e0bad"
+        },
+        {
+          "headline": "4 Top Rated Stocks to Watch After a Record Black Friday: ANF, KSS, HAS, WWW",
+          "summary": "These highly ranked stocks have gained more than 30% YTD, and record Black Friday spending suggests they could have more room to run.",
+          "sentiment": 0.927,
+          "source": "Finnhub",
+          "published": "2026-11-30",
+          "url": "https://finnhub.io/api/news?id=079d66ff93d9763a055908815ea9a431b5be2752f5152599335de27f303875c4"
+        },
+        {
+          "headline": "Zacks Investment Ideas feature highlights: Abercrombie & Fitch, Kohl's, Hasbro and Wolverine Worldwide",
+          "summary": "Record Black Friday spending boosts the holiday retail outlook, putting ANF, KSS, HAS and WWW in focus as four top-rated stocks with strong gains.",
+          "sentiment": 0.908,
+          "source": "Finnhub",
+          "published": "2026-12-01",
+          "url": "https://finnhub.io/api/news?id=53af8045ba92b634d27780674468b721e1dbaab4bef53a83a6701b85d9cfaf13"
+        },
+        {
+          "headline": "GameStop Tops Amazon in Stock Ratings Ahead of Holiday Season",
+          "summary": "GameStop leads consumer discretionary stock rankings as holiday retail sales are projected to surpass $1 trillion.",
+          "sentiment": 0.9,
+          "source": "Finnhub",
+          "published": "2026-11-25",
+          "url": "https://finnhub.io/api/news?id=f4f1a75fdfa58cfc4bb38382283284671eccc631fbf14cd6cacd353230e3ce2a"
+        },
+        {
+          "headline": "Top 3 holiday consumer stocks: Walmart, Hasbro, and Ulta Beauty",
+          "summary": "Investing.com -- The strongest three candidates are Walmart, Hasbro, and Ulta Beauty. This screen required US consumer stocks above $10B market cap, positive three-month returns, revenue growth, and positive analyst-target upside.",
+          "sentiment": 0.86,
+          "source": "Finnhub",
+          "published": "2026-11-25",
+          "url": "https://finnhub.io/api/news?id=132a01879496e5cc0f65d58edd996ab8f7d382d78e6cff6287363548ef28038e"
+        },
+        {
+          "headline": "Why Is Hasbro (HAS) Moving Its Headquarters To Boston?",
+          "summary": "Hasbro (NasdaqGS:HAS) disclosed plans to shift its corporate headquarters from Pawtucket, Rhode Island, to Boston, Massachusetts. Local officials in Rhode Island publicly criticized the relocation, citing concerns about employment, tax revenue, and t",
+          "sentiment": -0.831,
+          "source": "Finnhub",
+          "published": "2026-11-26",
+          "url": "https://finnhub.io/api/news?id=7e581d72d89fd914d9abb3815981b5ffef48c2554c4de16719d2a1f62f5d553c"
+        }
+      ]
+    },
+    {
+      "symbol": "LLY",
+      "direction": "LONG",
+      "trade_type": "swing",
+      "shares": 4,
+      "entry_price": 1376.9399,
+      "stop_loss": 1294.54,
+      "target": 1500.54,
+      "entry_date": "2026-12-02",
+      "entry_time": "14:30",
+      "composite_score": 71.416015625,
+      "verdict": "WATCH",
+      "reason": "RSI_PULLBACK setup, score 71.4, RSI 53, EPS growth 16%",
+      "bull_thesis": "",
+      "bear_risks": "",
+      "full_memo": "",
+      "full_news": [
+        {
+          "headline": "Hims & Hers Just Dropped 44% in a Month. Is It Time to Sell, or Load Up?",
+          "summary": "Key TakeawaysHims & Hers stock has dropped 44% in the past month, mostly after it cut its 2026 adjusted EBITDA outlook for the third time this year. Revenue grew 49%, but gross margin fell to 57% from 74% as branded drugs from Eli Lilly and Novo Nord",
+          "sentiment": -0.969,
+          "source": "Finnhub",
+          "published": "2026-12-01",
+          "url": "https://finnhub.io/api/news?id=0bcb656849de00f59f1342c3a6dde72db3437680ad05db927a90d1e80f946c83"
+        },
+        {
+          "headline": "Is Truist Wrong to Give Up on Hims & Hers? Wall Street Still Sees $26",
+          "summary": "Key TakeawaysTruist cut its Hims & Hers price target to $18 from $32 and kept a Hold rating, with the stock down 62% from its 52-week high. Third-quarter revenue rose 49%, but gross margin fell to 57% from 74% as more sales came from branded weight-l",
+          "sentiment": -0.963,
+          "source": "Finnhub",
+          "published": "2026-11-30",
+          "url": "https://finnhub.io/api/news?id=b24719768479327fd35020701cd4eb99743ad232070c302f168b0d45a5430ee6"
+        },
+        {
+          "headline": "Novo Nordisk Cuts More Jobs in Denmark Amid Eli Lilly Rivalry",
+          "summary": "The pharmaceutical company is restructuring its product strategy division as it seeks to regain market leadership from Eli Lilly.",
+          "sentiment": -0.959,
+          "source": "Finnhub",
+          "published": "2026-12-02",
+          "url": "https://finnhub.io/api/news?id=71c07d9b6050f9575c01a5a946c2fb371ba9548f04374927db190c0f3942bc6a"
+        },
+        {
+          "headline": "Broadcom and Eli Lilly\u2019s Market Caps Are \u201cNow Converging.\u201d Only One Is Priced Like a Cyclical",
+          "summary": "Key TakeawaysBroadcom\u2019s market value, about $1. 55 trillion, has slid toward Eli Lilly\u2019s, about $1.",
+          "sentiment": -0.952,
+          "source": "Finnhub",
+          "published": "2026-12-01",
+          "url": "https://finnhub.io/api/news?id=48dfc5fff7de177d2584fc26667ae1445498d1fb54c66e6bde1e1917a58de1b8"
+        },
+        {
+          "headline": "Definium Therapeutics: 'Strong Buy' On Trial Win GAD DT120 ODT And Other Catalysts",
+          "summary": "Analyst rates Definium Therapeutics, Inc., a Strong Buy after two positive phase 3 GAD trials; the company expects a potential GAD NDA filing in H1 2027.",
+          "sentiment": 0.933,
+          "source": "Finnhub",
+          "published": "2026-11-30",
+          "url": "https://finnhub.io/api/news?id=338e5d22a8145f399eaefa8e650c6db93548478faad648d3685f1252bc4bc04e"
+        },
+        {
+          "headline": "Novo Nordisk trims product strategy roles in Denmark, Bloomberg reports",
+          "summary": "Investing.com -- Novo Nordisk A/S (NYSE:NVO) is eliminating roles within its product and portfolio strategy department in Denmark as the drugmaker accelerates an operational restructuring aimed at regaining market share in obesity treatments, accordi",
+          "sentiment": -0.931,
+          "source": "Finnhub",
+          "published": "2026-12-01",
+          "url": "https://finnhub.io/api/news?id=5c552bc9ddf146c6f3834d25daf48838221b75a30656832e1831bde826d3afec"
+        },
+        {
+          "headline": "Eli Lilly's Pipeline Beyond Weight-Loss Drugs Seen Supporting Long-Term Growth, UBS Says",
+          "summary": "Eli Lilly (LLY) may generate more than $50 billion in peak annual sales from drugs outside its obesi",
+          "sentiment": 0.928,
+          "source": "Finnhub",
+          "published": "2026-11-30",
+          "url": "https://finnhub.io/api/news?id=8a19a91478176ed42cf2a3a1feee8c10f26ac6c745727b1723b60203e104193e"
+        },
+        {
+          "headline": "Eli Lilly pipeline offers $50B growth opportunity beyond obesity, says UBS",
+          "summary": "Eli Lilly and Co (NYSE:LLY) has more than $50 billion in potential peak sales opportunities across five therapeutic areas beyond obesity, according to UBS, which believes its expanding drug pipeline could sustain growth well into the 2030s. Ahead of",
+          "sentiment": 0.916,
+          "source": "Finnhub",
+          "published": "2026-11-30",
+          "url": "https://finnhub.io/api/news?id=3b51b91de71f71614fd3f1b0e0129bc3658de6aff783e4628a25ca000c76fa47"
+        },
+        {
+          "headline": "Eli Lilly Is Up 30% in a Year. UBS Sees Another 23%, and It\u2019s Looking Past Obesity",
+          "summary": "Key TakeawaysUBS raised its Eli Lilly price target to $1,720 from $1,625 and kept its Buy rating. That\u2019s the highest target on the Street and 23% above the price.",
+          "sentiment": 0.913,
+          "source": "Finnhub",
+          "published": "2026-12-01",
+          "url": "https://finnhub.io/api/news?id=d8c218fca883325692322049400decfc772948b1ce4f4770f74c0f7468b4641a"
+        },
+        {
+          "headline": "AbbVie Stock Hits a New All-Time High. Here's Why It's Not Too Late to Buy",
+          "summary": "The healthcare company has been posting excellent numbers, and its valuation isn't all that high, especially given its growth opportunities.",
+          "sentiment": 0.904,
+          "source": "Finnhub",
+          "published": "2026-12-01",
+          "url": "https://finnhub.io/api/news?id=06b0439485649409b1761ff712ade8b9c4e50a76e4a6a9bdf4829b90eeeefb35"
+        }
+      ]
+    },
+    {
+      "symbol": "CF",
+      "direction": "LONG",
+      "trade_type": "swing",
+      "shares": 56,
+      "entry_price": 120.45,
+      "stop_loss": 112.38,
+      "target": 132.56,
+      "entry_date": "2026-12-02",
+      "entry_time": "14:30",
+      "composite_score": 68.970703125,
+      "verdict": "WATCH",
+      "reason": "RSI_PULLBACK setup, score 69.0, RSI 54, EPS growth 24%",
+      "bull_thesis": "",
+      "bear_risks": "",
+      "full_memo": "",
+      "full_news": [
+        {
+          "headline": "Mosaic's Faustina Plant Sale to CF Strengthens Financial Flexibility",
+          "summary": "MOS' $600 million Faustina ammonia plant sale to CF Industries is set to enhance financial flexibility, reduce debt and secure long-term ammonia supplies.",
+          "sentiment": 0.94,
+          "source": "Finnhub",
+          "published": "2026-11-25",
+          "url": "https://finnhub.io/api/news?id=1e11e4d062a6c81ed50a180a7b048efcaae27215553c83cf8bf56bcf0c09a640"
+        }
+      ]
+    },
+    {
+      "symbol": "TRV",
+      "direction": "LONG",
+      "trade_type": "swing",
+      "shares": 16,
+      "entry_price": 400.06,
+      "stop_loss": 384.14,
+      "target": 423.93,
+      "entry_date": "2026-12-02",
+      "entry_time": "14:30",
+      "composite_score": 68.09417459239131,
+      "verdict": "WATCH",
+      "reason": "RSI_PULLBACK setup, score 68.1, RSI 54, EPS growth 2%",
+      "bull_thesis": "",
+      "bear_risks": "",
+      "full_memo": "",
+      "full_news": [
+        {
+          "headline": "Global Indemnity (GBLI) Stock Is Up 6.6% Today Without Company News",
+          "summary": "On Friday, Nov. 27, the stock rose 6.6% by 10:00 a.m. ET without company-specific news as the broader market rallied.",
+          "sentiment": 0.931,
+          "source": "Finnhub",
+          "published": "2026-11-27",
+          "url": "https://finnhub.io/api/news?id=99c75f4f62cace737de1139ae4e6406b519d5dd9d2f2c781a73bfda33d480e89"
+        },
+        {
+          "headline": "Definity Financial Raises Travelers Synergy Target to $125 Million, Eyes Top-Three Spot",
+          "summary": "Definity Financial (TSE:DFY) is slightly ahead of its long-term growth plan as it integrates its Travelers acquisition and pursues a place among Canada\u2019s top three property and casualty insurers, CEO and President Rowan Saunders said. Saunders said D",
+          "sentiment": 0.931,
+          "source": "Finnhub",
+          "published": "2026-11-27",
+          "url": "https://finnhub.io/api/news?id=680c82751715515d7565382cc2198668febf398bc020f91cc1f4576d545b89f4"
+        },
+        {
+          "headline": "Travelers Casualty Lines Improved, Property Mixed, Truist Says",
+          "summary": "Travelers' (TRV) casualty insurance lines improved, while property lines were mixed, Truist Securiti",
+          "sentiment": 0.925,
+          "source": "Finnhub",
+          "published": "2026-11-25",
+          "url": "https://finnhub.io/api/news?id=b86c51697176dff70671e6021e1649c609298bb45271d83d17fa6171618c9ee3"
+        },
+        {
+          "headline": "Apple, Amgen Lead 5 Dow Jones Stocks Near Buy Points",
+          "summary": "These Dow Jones components have show strong relative strength in a tricky market. Most are actionable now, including Apple stock.",
+          "sentiment": 0.912,
+          "source": "Finnhub",
+          "published": "2026-11-28",
+          "url": "https://finnhub.io/api/news?id=861f71a3f1fb2a02015fcb4a8ed87f05672a5c88b9b85de57fb0b29ed70ad153"
+        },
+        {
+          "headline": "Can Travelers Companies (TRV) Justify Its Price As Truist Flags Better Casualty Results?",
+          "summary": "Travelers Companies (TRV) came into focus after a Truist Securities research note highlighted improving casualty insurance results, including progress in the previously unprofitable other liability occurrence line, while property performance remained",
+          "sentiment": 0.905,
+          "source": "Finnhub",
+          "published": "2026-11-26",
+          "url": "https://finnhub.io/api/news?id=03f7691e551eadf24f3f4a1757fb77853b2a44edce87b74f6f69df193936f2f8"
+        },
+        {
+          "headline": "Travelers (TRV) Stock Could Be 45% Undervalued As Excess Returns Impress",
+          "summary": "Travelers Companies has seen its share price climb sharply in recent years, which naturally raises a question for you as an investor. Is the current valuation really supported by the returns the insurer earns on the capital it deploys into its underw",
+          "sentiment": 0.827,
+          "source": "Finnhub",
+          "published": "2026-11-26",
+          "url": "https://finnhub.io/api/news?id=f573d4ca3e15701b440a04674b7db84745a3b4d2a9949e434069fc376cb76625"
+        },
+        {
+          "headline": "Casualty Improvement Altering The Investment Case For Travelers Stock (TRV)?",
+          "summary": "Truist Securities recently reported that Travelers' casualty insurance lines, including the previously unprofitable other liability (occurrence) segment, showed operational improvement in direct underwriting results. The progress in a casualty segmen",
+          "sentiment": 0.826,
+          "source": "Finnhub",
+          "published": "2026-11-26",
+          "url": "https://finnhub.io/api/news?id=3e2da406d3e3c5838e4ee710196be3ce0584d04b4150170d8a681f684e13b6f3"
+        },
+        {
+          "headline": "Dow Jones Futures Rise With U.S. Markets Shut; Look For This Bullish Signal",
+          "summary": "Futures are rising with U.S. markets shut after a wild session in which the Nasdaq rallied off lows while the Dow Jones and Anthropic reversed higher.",
+          "sentiment": 0.637,
+          "source": "Finnhub",
+          "published": "2026-11-26",
+          "url": "https://finnhub.io/api/news?id=25e251e96603bf647960d91d405b09b6ec8a41ac3646bcf46669b4eecc0a2efd"
+        },
+        {
+          "headline": "Global Indemnity (GBLI) Stock Is Up 7.5% Today Without Company News",
+          "summary": "Global Indemnity shares rose 7.5% on Wednesday, Nov. 25, without company-specific news, as other insurers gained and the broader market fell.",
+          "sentiment": 0.554,
+          "source": "Finnhub",
+          "published": "2026-11-25",
+          "url": "https://finnhub.io/api/news?id=ce417d4ff8cc4c1ae21d8e4d73ed82fec8567e8759b39c021930f94f597456ac"
+        },
+        {
+          "headline": "Dow Jones Futures Rise After Nasdaq Slashes Losses In Wild Market Ride",
+          "summary": "The market went on a wild ride before Thanksgiving, but the Dow and Anthropic reversed higher while the Nasdaq and Nvidia came well off lows.",
+          "sentiment": -0.499,
+          "source": "Finnhub",
+          "published": "2026-11-26",
+          "url": "https://finnhub.io/api/news?id=a0d43b3eb4a909a4aac44c3d968497747a467d227e9de03170793573844b8eb5"
+        }
+      ]
+    },
+    {
+      "symbol": "OKTA",
+      "direction": "LONG",
+      "trade_type": "swing",
+      "shares": 32,
+      "entry_price": 206.28,
+      "stop_loss": 177.56,
+      "target": 249.36,
+      "entry_date": "2026-12-02",
+      "entry_time": "14:30",
+      "composite_score": 67.591796875,
+      "verdict": "WATCH",
+      "reason": "RSI_PULLBACK setup, score 67.6, RSI 54, EPS growth 73%",
+      "bull_thesis": "",
+      "bear_risks": "",
+      "full_memo": "",
+      "full_news": [
+        {
+          "headline": "S&P 500 Premarket Losers on Dec. 2, 2026",
+          "summary": "S&P 500 premarket losers on Dec. 2, 2026 include Marvell, NetApp, Lumentum, Okta, and Sandisk, with declines compared with their latest closing prices.",
+          "sentiment": -0.967,
+          "source": "Finnhub",
+          "published": "2026-12-02",
+          "url": "https://finnhub.io/api/news?id=6df4de8983afc2515bc21fd3dbd3903e45795ecf0205f4b774653aecdf983764"
+        },
+        {
+          "headline": "OKTA INC (NASDAQ:OKTA) Shares Fall After Soft Guidance Despite In-Line Q3 Results",
+          "summary": "Okta Q3 revenue matched estimates and EPS beat, but soft Q4 and full-year guidance sent shares down 8.9% after hours.",
+          "sentiment": -0.965,
+          "source": "Finnhub",
+          "published": "2026-12-01",
+          "url": "https://finnhub.io/api/news?id=eed24681d49c95686606247894c2992306989be6dd66a2e9a0a603d4130e61ca"
+        },
+        {
+          "headline": "Marvell Posts Mixed Q3 Results, Joins Credo Technology, MongoDB And Other Big Stocks Moving Lower In Wednesday\u2019s Pre-Market Session",
+          "summary": "U.S. futures mixed; Marvell slid 8% after mixed results despite strong guidance. Ardent, Credo, MongoDB, Okta and others also fell premarket.",
+          "sentiment": -0.964,
+          "source": "Finnhub",
+          "published": "2026-12-02",
+          "url": "https://finnhub.io/api/news?id=7f5c85f601e66fc41867168ac2e05877b09fa3656ab5183446c663a7f062c492"
+        },
+        {
+          "headline": "Okta Stocks Move Lower Hours Before Q3 Results",
+          "summary": "Consensus expects revenue of about $816 million and EPS near $0.93 when the identity security company reports after the close.",
+          "sentiment": -0.961,
+          "source": "Finnhub",
+          "published": "2026-12-01",
+          "url": "https://finnhub.io/api/news?id=1901553c5797eae1b4eab7ada4512e7ca17fffddff3fa70183865b692852520f"
+        },
+        {
+          "headline": "Okta Earnings Top Views. Guidance Slightly Above Views. Shares Fall.",
+          "summary": "Okta reported Q3 earnings and revenue that topped estimates while guidance for a key financial metric came in above views.",
+          "sentiment": -0.956,
+          "source": "Finnhub",
+          "published": "2026-12-01",
+          "url": "https://finnhub.io/api/news?id=25d86154678da7cfb4909c046a7ab38314ce31620c529ea1b83bcd7d5e00d8be"
+        },
+        {
+          "headline": "Okta Shares Sink After Earnings Beat Fails to Impress Wall Street",
+          "summary": "Okta Shares Plunge After Fourth-Quarter Forecast Sparks Investor Concerns",
+          "sentiment": -0.954,
+          "source": "Finnhub",
+          "published": "2026-12-02",
+          "url": "https://finnhub.io/api/news?id=75b5a4de5982b10f76dc500fde1f2ded8aefef3ccb5200aeb011e46e7dbe975a"
+        },
+        {
+          "headline": "Okta's Backlog Tops $5 Billion, but the Outlook Cools",
+          "summary": "Fourth-quarter cRPO growth is guided to 12% to 13%, slowing from 15% in the third quarter",
+          "sentiment": -0.953,
+          "source": "Finnhub",
+          "published": "2026-12-02",
+          "url": "https://finnhub.io/api/news?id=870b6adac7adc38f668f4b5220e57ec5879b390303a3fbca3b4420bb1cb575e4"
+        },
+        {
+          "headline": "Dow Jones Futures: Techs Fall As Lawmakers Rip Nvidia CEO Jensen Huang; Warren Buffett Dies At 96",
+          "summary": "The market rally cleared a hurdle, with more to come. GitLab, Okta lead key overnight earnings. Warren Buffett has died at age 96.",
+          "sentiment": -0.952,
+          "source": "Finnhub",
+          "published": "2026-12-02",
+          "url": "https://finnhub.io/api/news?id=c6365815e31357944747871c9591b3a9db37018fa22f4a2299335f5b8e07bdf7"
+        },
+        {
+          "headline": "S&P 500 Top Movers: Today's US Session Gainers and Losers",
+          "summary": "S&P 500 top movers for today's US session: Bloom Energy leads gainers at 17.05%, while Universal Health Services posts the steepest decline at 5.08%.",
+          "sentiment": -0.944,
+          "source": "Finnhub",
+          "published": "2026-12-01",
+          "url": "https://finnhub.io/api/news?id=0c36e0e70f01d34102d61d5ae28acad775476e128a52d89c899cedd70fa7e380"
+        },
+        {
+          "headline": "Okta Inc (OKTA) (Q3 2027) Earnings Call Highlights: Record Bookings, AI Identity Momentum, and ...",
+          "summary": "AI-generated: Okta Inc (OKTA) delivered its two largest deals ever and more than doubled its AI customer base, while guiding Q4 revenue growth to a decelerating 10-11%.",
+          "sentiment": 0.939,
+          "source": "Finnhub",
+          "published": "2026-12-02",
+          "url": "https://finnhub.io/api/news?id=efd9cf281a220f34d61c97ded5343bc720ed8ce8d8deca9e07e73b6b61b21f7f"
+        }
+      ]
+    },
+    {
+      "symbol": "TXN",
+      "direction": "LONG",
+      "trade_type": "swing",
+      "shares": 22,
+      "entry_price": 295.0,
+      "stop_loss": 262.46,
+      "target": 343.81,
+      "entry_date": "2026-12-02",
+      "entry_time": "14:30",
+      "composite_score": 66.892578125,
+      "verdict": "WATCH",
+      "reason": "SEPA_PULLBACK setup, score 66.9, RSI 53, EPS growth 78%",
+      "bull_thesis": "",
+      "bear_risks": "",
+      "full_memo": "",
+      "full_news": [
+        {
+          "headline": "Tracking Terry Smith's Fundsmith 13F Portfolio - Q3 2026 Update",
+          "summary": "Fundsmith\u00e2\u0080\u0099s Q3 2026 13F portfolio fell to $12.92 billion from $13.65 billion as holdings rose to 42; Visa and Mastercard stakes increased.",
+          "sentiment": -0.967,
+          "source": "Finnhub",
+          "published": "2026-12-01",
+          "url": "https://finnhub.io/api/news?id=6644c240288cfc958547ce9506220e5af037ce0f10dedac2418d030e5dc0dfa1"
+        },
+        {
+          "headline": "Will Texas Instruments' 300mm Fabs Strengthen Its Cost Advantage?",
+          "summary": "TXN's 300mm fabs are likely to strengthen its cost advantage, boost margins and drive stronger free cash flow as production scales and utilization rises.",
+          "sentiment": 0.942,
+          "source": "Finnhub",
+          "published": "2026-11-30",
+          "url": "https://finnhub.io/api/news?id=91efd090783725151c627c2cebbf62ee0e708d13cb84afc7fef4291c1ed27a0f"
+        },
+        {
+          "headline": "All You Need to Know About Texas Instruments (TXN) Rating Upgrade to Strong Buy",
+          "summary": "Texas Instruments (TXN) might move higher on growing optimism about its earnings prospects, which is reflected by its upgrade to a Zacks Rank #1 (Strong Buy).",
+          "sentiment": 0.938,
+          "source": "Finnhub",
+          "published": "2026-11-27",
+          "url": "https://finnhub.io/api/news?id=efc131b829a5084f28a4f819f2ce5a00d4d1f2b4852b22e27809e7716ddfbb89"
+        },
+        {
+          "headline": "Skyworks (SWKS) Stock Is Up 6.5% Today Along With Chip Rally",
+          "summary": "On Friday, Nov. 27, Skyworks rose 6.5% as chip stocks rallied, without company-specific news",
+          "sentiment": 0.936,
+          "source": "Finnhub",
+          "published": "2026-11-27",
+          "url": "https://finnhub.io/api/news?id=c8df959a07ed1f5343283db2befe0af7dea3ba07e9069186bc9f604c0c4e09fa"
+        },
+        {
+          "headline": "Why Is Texas Instruments Stock Climbing Today?",
+          "summary": "Shares of Texas Instruments (NASDAQ:TXN) rose 2. 7% in pre-market trading on Friday, supported by a recent analyst upgrade and improving sentiment across the semiconductor sector following several volatile trading sessions.",
+          "sentiment": 0.93,
+          "source": "Finnhub",
+          "published": "2026-11-27",
+          "url": "https://finnhub.io/api/news?id=3d5225fac64ad7bcfd10f906576951eb684ac8266b843242592aa82473cd57b6"
+        },
+        {
+          "headline": "Afero and Texas Instruments Expand Partnership to Accelerate Secure IoT Development",
+          "summary": "LOS ALTOS, Calif., December 01, 2026--Afero, the enterprise-grade secure IoT platform that powers more than 20 million connected devices across 200+ product categories, today announced that it has achieved Premium Partner status with Texas Instrument",
+          "sentiment": 0.927,
+          "source": "Finnhub",
+          "published": "2026-12-01",
+          "url": "https://finnhub.io/api/news?id=3309329bef4fc1383cb959750a66f525f85ef72f10d9a4ead1e5c94380b4c160"
+        },
+        {
+          "headline": "Will Earnings Upgrades Change Texas Instruments Stock Narrative",
+          "summary": "Texas Instruments has recently drawn fresh attention as earnings estimates for the current year moved higher, dividend yield remained above the industry average, and the group pushed ahead with major capacity projects in Richardson, Lehi, and Sherman",
+          "sentiment": 0.926,
+          "source": "Finnhub",
+          "published": "2026-11-27",
+          "url": "https://finnhub.io/api/news?id=c82bbbd71cd35becb0fa455de0b7e23d54bba7bb2e1849275d169154f6b13ac4"
+        },
+        {
+          "headline": "NVIDIA and Partners Expand US Manufacturing, Create Jobs and Invest in American Workers",
+          "summary": "Collaborations Contribute to a Computing Infrastructure Buildout That Could Support More Than 300,000 American Manufacturing Jobs, With Courses and Programs to Prepare More Americans for That Work NVIDIA and Partners Expand US Manufacturing and Creat",
+          "sentiment": 0.912,
+          "source": "Finnhub",
+          "published": "2026-12-01",
+          "url": "https://finnhub.io/api/news?id=d3e193b01ab9ca2578541b78c19f0a8113d73dfa91ed7a6bebfaeb5800a6471e"
+        },
+        {
+          "headline": "SEALSQ (LAES) Stock Is Up 22.0% Today Without Company News",
+          "summary": "SEALSQ shares jumped 22.0% on Friday, Nov. 27, as stocks and chipmakers rallied, but no company-specific news explained the move.",
+          "sentiment": 0.906,
+          "source": "Finnhub",
+          "published": "2026-11-27",
+          "url": "https://finnhub.io/api/news?id=f2ffddf9a9f6e68b25ad688144c6a9d8c77c083e25689d781243349a6195a6b5"
+        },
+        {
+          "headline": "Should Analog Devices Stock's Drop After Earnings Worry You?",
+          "summary": "If you own Analog Devices, or have been waiting for a better price, last week posed an awkward question. The company beat expectations on Tuesday, Nov 24, and the stock still fell about 17% that day, while the S&P 500 slipped less than 1%. What chang",
+          "sentiment": -0.904,
+          "source": "Finnhub",
+          "published": "2026-12-01",
+          "url": "https://finnhub.io/api/news?id=80987123707678f8d85672c943852c0a2bae0ba0ce0746daf80e844295a77b96"
+        }
+      ]
+    },
+    {
+      "symbol": "AMGN",
       "direction": "LONG",
       "trade_type": "swing",
       "shares": 14,
-      "entry_price": 526.444,
-      "stop_loss": 502.44,
-      "target": 562.45,
-      "entry_date": "2026-10-16",
-      "entry_time": "18:49",
-      "composite_score": 62.79608294930877,
+      "entry_price": 466.63,
+      "stop_loss": 441.83,
+      "target": 503.83,
+      "entry_date": "2026-12-02",
+      "entry_time": "14:30",
+      "composite_score": 65.53549592391303,
       "verdict": "WATCH",
-      "reason": "SEPA_PULLBACK setup, score 62.8, RSI 56, EPS growth 31%",
+      "reason": "SEPA_PULLBACK setup, score 65.5, RSI 58, EPS growth 20%",
       "bull_thesis": "",
       "bear_risks": "",
       "full_memo": "",
       "full_news": [
         {
-          "headline": "Microsoft Q1 Preview: A 27.5x Stock, A $25 Billion Cost Problem, And A 60% Fix",
-          "summary": "Microsoft is rated a Buy, driven by underappreciated revenue upside from usage-based billing in Microsoft 365 Copilot. Read more on MSFT stock here.",
-          "sentiment": -0.94,
+          "headline": "Small Caps and Blue Chips Outpace Broader Market Through Midweek Session",
+          "summary": "Stock Preachers News Commentary - Stocks were mixed in afternoon trading Wednesday as the Russell 2000 and Dow Jones Industrial Average pushed to gains while the S&P 500 and Nasdaq Composite slipped on the day. The small-cap and blue-chip benchmarks",
+          "sentiment": -0.957,
           "source": "Finnhub",
-          "published": "2026-10-16",
-          "url": "https://finnhub.io/api/news?id=dfa7c59ca08e8fda07a99fdbea1edf5ad1d2f3bcc06c1b01d20a0a42c0ec6cf6"
+          "published": "2026-11-25",
+          "url": "https://finnhub.io/api/news?id=8cd8db4c81314279f44f3e06dcf2bc1f11cf3d010c9684b067926310503c350a"
         },
         {
-          "headline": "This Week In Cloud AI - Akamai Technologies Boosts Global Cloud Service Adoption",
-          "summary": "Akamai Technologies has observed a significant increase in customer adoption of its cloud computing services, largely driven by the growing demand for high-performance computing across AI and enterprise SaaS workloads. The company reported that this",
-          "sentiment": 0.936,
+          "headline": "Amgen: Blockbusters And MariTide Strengthen The Bull Case",
+          "summary": "The bull case for Amgen: Blincyto sales rose 26.5% to $496 million, and Evenity grew 38.8% to $751 million, supporting an attractive risk/reward profile.",
+          "sentiment": 0.943,
           "source": "Finnhub",
-          "published": "2026-10-16",
-          "url": "https://finnhub.io/api/news?id=9bb9cbf4a984087c6b956308e6aff4aa9a3123c06789c31aa94718359a9b82a7"
+          "published": "2026-11-30",
+          "url": "https://finnhub.io/api/news?id=f7c637c59de36c9a3634a928af3dc64827e44857f90d2e403d01e3353c11cb79"
         },
         {
-          "headline": "NiSource Expands Microsoft Power Deal, Projects $1.75B In Customer Savings",
-          "summary": "NiSource\u2019s new 20-year power agreement with Microsoft is expected to lift projected savings for NIPSCO electric customers to $1.75 billion across data-center contracts, alongside plans to add generation and battery-storage capacity.",
-          "sentiment": 0.936,
+          "headline": "Is Amgen (AMGN) Fully Valued As Its OPDIVO Biosimilar Patent Settlement Clears The Way?",
+          "summary": "Amgen (AMGN) moved into focus after settling U.S. patent litigation over its investigational OPDIVO biosimilar ABP 206, which could clear a path for possible earlier market entry if the therapy secures FDA approval. The settlement lands after a stron",
+          "sentiment": 0.934,
           "source": "Finnhub",
-          "published": "2026-10-16",
-          "url": "https://finnhub.io/api/news?id=eef1721a26acaa11ffa2b4a1ba1020dc353d6efb0ac5a29c1e13aa511bc14973"
+          "published": "2026-11-30",
+          "url": "https://finnhub.io/api/news?id=809a38878d7d2bd238ba3ab7e87a7d6b742915f7e9f60f286a8fa9e63e5eadf6"
         },
         {
-          "headline": "NiSource announces long-term agreement with Microsoft expected to increase customer savings and support Indiana\u2019s economic growth",
-          "summary": "MERRILLVILLE, Ind., October 16, 2026--NiSource Inc. (NYSE: NI) announced today a new long-term energy agreement with Microsoft for its previously announced northwest Indiana campus. The agreement is expected to expand customer savings while supportin",
-          "sentiment": 0.932,
+          "headline": "Revolution Medicines Short Interest Climbs As Bears Add To Bets",
+          "summary": "Revolution Medicines Inc. (NASDAQ:RVMD) saw short sellers add to their positions.Short interest rose 5.05% to 13.74 million shares as of the Nov. 13 settlement date, from 13.08 million at the Oct. 30 report. That is",
+          "sentiment": 0.917,
           "source": "Finnhub",
-          "published": "2026-10-16",
-          "url": "https://finnhub.io/api/news?id=3f3df1ada20529070a880201afe44837fb7b9a24096341e19f31506e6fe85905"
+          "published": "2026-11-30",
+          "url": "https://finnhub.io/api/news?id=4e52ff0bad0b12e1e150e9155d5d6ea711748cbc4b1327c3500cee1bb139c9e3"
         },
         {
-          "headline": "NiSource Signs 20-Year Microsoft Power Agreement for 1,100 MW Indiana Data Centre Campus",
-          "summary": "NiSource Inc. (NYSE:NI) has entered into a 20-year energy agreement with Microsoft Corporation (NASDAQ:MSFT) to supply approximately 1,100 megawatts (MW) of generation resources to a data centre campus in northwest Indiana.",
-          "sentiment": 0.902,
+          "headline": "AbbVie Short Interest Rises, Remains Below August Peak",
+          "summary": "AbbVie Inc. (NYSE:ABBV) short sellers added to their positions, increasing bearish bets in the latest reporting period.Short interest rose 5.64% to 16.70 million shares as of the Nov. 13 settlement date, from 15.81",
+          "sentiment": 0.917,
           "source": "Finnhub",
-          "published": "2026-10-16",
-          "url": "https://finnhub.io/api/news?id=107768aef7b8645a9782b9c73428a039629523b349cf7283b86920e80fd0445c"
+          "published": "2026-11-26",
+          "url": "https://finnhub.io/api/news?id=a8c0ee742d8af3c61ba5875e101cdad5e223b258e9bf67b0390e106aaf6fe44b"
         },
         {
-          "headline": "Strong Azure Results Powered Microsoft Corporation\u2019s (MSFT) Rally",
-          "summary": "Diamond Hill Capital, a First Eagle Investment Management company, issued its Q3 2026 investor letter for its \u201cLarge Cap Strategy\u201d. The letter can be downloaded here. The Strategy returned 3.18% (net of fees) in the quarter, outperforming the 2.61% r",
-          "sentiment": 0.881,
+          "headline": "Apple, Amgen Lead 5 Dow Jones Stocks Near Buy Points",
+          "summary": "These Dow Jones components have show strong relative strength in a tricky market. Most are actionable now, including Apple stock.",
+          "sentiment": 0.912,
           "source": "Finnhub",
-          "published": "2026-10-16",
-          "url": "https://finnhub.io/api/news?id=7b39714a15f33bc629f7386c81797b0b1bff3da64201132e43231ed099583b2b"
+          "published": "2026-11-28",
+          "url": "https://finnhub.io/api/news?id=861f71a3f1fb2a02015fcb4a8ed87f05672a5c88b9b85de57fb0b29ed70ad153"
         },
         {
-          "headline": "Does The Move In Snowflake Stock Change Anything?",
-          "summary": "Snowflake (SNOW) stock rose 59.3% from January 18 to October 15, 2026, against 12.5% for the S&P 500. The company reported quarterly results three times along the way, on February 25, May 27 and September 2. Buyers appear to be betting that customers",
-          "sentiment": 0.833,
+          "headline": "The Anti-obesity Medication Market 2026-2033 | GLP-1 Innovation Drives 31.7% CAGR, Unlocking a $176.4 Billion Market by 2033 | Features Profiles of Novo Nordisk, Lilly USA, Amgen, Pfizer, Viking Therapeutics and More",
+          "summary": "Dublin, Nov. 27, 2026 (GLOBE NEWSWIRE) -- \"Anti-obesity Medication Market Size, Share & Trends Analysis Report 2026-2033\" has been added to ResearchAndMarkets.com's offering. The global anti-obesity medication market was valued at USD 19.5 billion in",
+          "sentiment": 0.897,
           "source": "Finnhub",
-          "published": "2026-10-16",
-          "url": "https://finnhub.io/api/news?id=fbd14ade6214cff0bbe86e260a9fd8d09e3391e0aa545d56f49dfb17e0b1f19f"
+          "published": "2026-11-27",
+          "url": "https://finnhub.io/api/news?id=37a8f9b33446d2e1f498530a3e9184372d6ceadc36b609de18381139ce32dae9"
         },
         {
-          "headline": "Is Amazon Stock Poised to Gain as AI Boosts Cash Flow Prospects?",
-          "summary": "AMZN's AI products, surging AWS sales and multibillion-dollar chip commitments can boost future cash flow, but rising capex and capacity constraints pose challenges.",
-          "sentiment": 0.811,
+          "headline": "2027 stock picks: 5 set and forget names for durable growth",
+          "summary": "Investing.com -- The 2027 outlook points to a bullish but bumpy year. The Bloomberg survey of eight strategists averages 8,638 for the S&P 500 at year-end 2027. A Reuters poll of 42 strategists has a lower median of 8,150.",
+          "sentiment": -0.896,
           "source": "Finnhub",
-          "published": "2026-10-16",
-          "url": "https://finnhub.io/api/news?id=30f94ee678b0fd2b24e116088be02237c338a2dc350167dbce779e6ed40aa09f"
+          "published": "2026-12-01",
+          "url": "https://finnhub.io/api/news?id=64299ceb8bbbac5352f4e0319f40ba261dcbafa6ace729e2dc531a908cfd1d60"
         },
         {
-          "headline": "StoneX Maintains Buy on Microsoft, Raises Price Target to $600",
-          "summary": "StoneX  analyst Yi Fu Lee   maintains Microsoft (NASDAQ:MSFT) with a Buy and raises the price target from $525 to $600.",
-          "sentiment": 0.799,
+          "headline": "Is Amgen Stock Outperforming the S&P 500?",
+          "summary": "Amgen has significantly outperformed the broader market, backed by strong financials and earnings growth, while analysts remain moderately bullish on its prospects.",
+          "sentiment": 0.886,
           "source": "Finnhub",
-          "published": "2026-10-16",
-          "url": "https://finnhub.io/api/news?id=f043edf950de2b36a7240f41335889c584b62884e90077e36c5af36dd81bd8b4"
+          "published": "2026-11-30",
+          "url": "https://finnhub.io/api/news?id=86948dcf2fa3c4cb68f45026fff02d2683c16f716507b7966e87e25e4c4fc1c1"
         },
         {
-          "headline": "Anthropic Might Be Worth \u2018Only\u2019 $1.5 Trillion. Why It Isn\u2019t a Disaster for the AI Trade.",
-          "summary": "AI stocks have been hit by worries about Anthropic's IPO but it isn't all bad news.",
-          "sentiment": -0.773,
+          "headline": "This MSA Safety Analyst Turns Bullish; Here Are Top 5 Upgrades For Wednesday",
+          "summary": "Analysts upgraded Vestis, Amgen, Ironwood, MSA Safety and Summit Therapeutics, raising price targets and outlooks.",
+          "sentiment": 0.856,
           "source": "Finnhub",
-          "published": "2026-10-16",
-          "url": "https://finnhub.io/api/news?id=c5435f7f9da4f120c0ff2d4dda20ce408c7d56366267155164de5fdf368b1781"
+          "published": "2026-12-02",
+          "url": "https://finnhub.io/api/news?id=1f4ddf93f72ec9ed873e04d768ab7c043cd9bd1b3872053b479dddd7a69c2d81"
         }
-      ],
-      "current_price": 475.46
+      ]
     },
     {
-      "symbol": "DVA",
+      "symbol": "COP",
       "direction": "LONG",
       "trade_type": "swing",
-      "shares": 38,
-      "entry_price": 185.96,
-      "stop_loss": 174.23,
-      "target": 203.56,
-      "entry_date": "2026-10-23",
-      "entry_time": "18:04",
-      "composite_score": 65.92788461538461,
+      "shares": 48,
+      "entry_price": 140.0,
+      "stop_loss": 132.49,
+      "target": 151.27,
+      "entry_date": "2026-12-02",
+      "entry_time": "14:30",
+      "composite_score": 64.908203125,
       "verdict": "WATCH",
-      "reason": "SEPA_PULLBACK setup, score 65.9, RSI 54, EPS growth 33%",
+      "reason": "RSI_PULLBACK setup, score 64.9, RSI 54, EPS growth 132%",
       "bull_thesis": "",
       "bear_risks": "",
       "full_memo": "",
       "full_news": [
         {
-          "headline": "Why DaVita (DVA) Stock Is Nosediving",
-          "summary": "Shares of dialysis provider DaVita Inc. (NYSE:DVA) fell 7.1% in the afternoon session after Axios reported that the Department of Health and Human Services released a new kidney care plan from the Trump administration.",
+          "headline": "Var Energi shares fall after over $1 bln equity raise to fund ConocoPhillips deal",
+          "summary": "Investing.com -- Var Energi shares fell nearly 4% on Wednesday, a day after the Norwegian energy company completed a large private placement to help fund its planned acquisition of ConocoPhillips\u2019 Norwegian upstream operations.",
           "sentiment": -0.967,
           "source": "Finnhub",
-          "published": "2026-10-20",
-          "url": "https://finnhub.io/api/news?id=f3d64a726c61902b791866cbb91cd3697397465396bd1aca14a0dbcfd4352f16"
+          "published": "2026-11-25",
+          "url": "https://finnhub.io/api/news?id=3b908dec22a78d3addf64a1d7fdeab3c27f1f40f6281947094cfaa1a49029f13"
         },
         {
-          "headline": "S&P 500 Top Movers: EFX and HAS Lead Today's Gainers, GM and DVA Fall",
-          "summary": "S&P 500 top movers today: Equifax and Hasbro gained over 10%, while General Motors and DaVita fell more than 7% in a mixed session.",
-          "sentiment": -0.952,
+          "headline": "Bad News for Exxon and Chevron: Goldman Sees Brent Falling \u201cRoughly $10\u201d Next Year on a Supply Glut",
+          "summary": "Key TakeawaysGoldman Sachs expects Brent and WTI crude to fall about $10 over the next year on an oil surplus of about 2 million barrels a day. Consensus estimates for ExxonMobil, Chevron and ConocoPhillips still reflect this year\u2019s wartime oil price",
+          "sentiment": -0.966,
           "source": "Finnhub",
-          "published": "2026-10-20",
-          "url": "https://finnhub.io/api/news?id=9767c866ea027121f6e583a1c9d55c71caf1930dcf32f3011cf51a1089f09880"
+          "published": "2026-11-25",
+          "url": "https://finnhub.io/api/news?id=794d143865b80e34650ce3e2e829f2b36ef5fd0e533f0a2ba9fd794904641d31"
         },
         {
-          "headline": "DaVita Stock Gains 55.6% Year to Date: What's Behind the Rally?",
-          "summary": "DaVita's 55.6% stock rally reflects stronger operating execution, improving treatment volumes and value-based kidney care gains despite reimbursement pressures.",
-          "sentiment": 0.945,
+          "headline": "The Oil Glut \u201cIs in the Forecast,\u201d Not the Data, Says Jeff Currie. Good News for Exxon and Chevron",
+          "summary": "Key TakeawaysExxonMobil stock fell 13. 8% in November, and Chevron fell with it, as Goldman Sachs forecasts a 2% oil surplus and a roughly $10 drop in Brent next year.",
+          "sentiment": -0.964,
           "source": "Finnhub",
-          "published": "2026-10-22",
-          "url": "https://finnhub.io/api/news?id=62fd12e5080b12b6263d31d607a9f1b4d07b54f3d1d98dbe99a2fb7960637686"
+          "published": "2026-12-01",
+          "url": "https://finnhub.io/api/news?id=56c0a84002f58a215ae4fdb5af2756fcaac7f64fd1985103aa91683186683150"
         },
         {
-          "headline": "DaVita Earnings Preview: What to Expect",
-          "summary": "DaVita is set to announce its third-quarter earnings next week, and analysts expect the company's bottom line to expand by double digits.",
-          "sentiment": 0.928,
+          "headline": "Targa's $13.3B Kinetik Buyout to Boost Permian Growth Prospects",
+          "summary": "TRGP's $13.3B KNTK buyout is expected to expand its Permian footprint, unlock operational synergies and strengthen its free cash flow outlook from 2028.",
+          "sentiment": 0.941,
           "source": "Finnhub",
-          "published": "2026-10-22",
-          "url": "https://finnhub.io/api/news?id=6779e9c95450a0e30c61214b9ceac4cfbd40387a272e6be21a2afc0e8c38dcf1"
+          "published": "2026-12-01",
+          "url": "https://finnhub.io/api/news?id=aebe6cc8e6448ea0039025ea62d9aaf056571232f6be84023fcc4987815d3bdd"
         },
         {
-          "headline": "Health Care Stocks Hit Record Highs, GM Drops Nearly 8%: Stock Market Today",
-          "summary": "Health care stocks climbed to record highs by midday Tuesday, with defensives and small caps leading a recovery from an early dip.",
-          "sentiment": 0.891,
+          "headline": "Favorable Crude Oil Outlook: What Lies Ahead for COP, EOG & FANG?",
+          "summary": "Favorable crude prices are boosting COP, EOG and FANG, supporting stronger margins, free cash flow and growth opportunities across their portfolios.",
+          "sentiment": 0.938,
           "source": "Finnhub",
-          "published": "2026-10-20",
-          "url": "https://finnhub.io/api/news?id=3482c1924b89e162572ba246e9d18ef4c7056d94d57c36f352953a973a66610a"
+          "published": "2026-11-25",
+          "url": "https://finnhub.io/api/news?id=abe02cfb2d039a1d56882fca47a2c594a56954695a978e4c14819b43b7557cdd"
         },
         {
-          "headline": "S&P 500 Top Movers: Gainers and Losers From Today's US Session",
-          "summary": "S&P 500 top movers for today's US session: Equifax led gainers at 11.46%, while General Motors led losers at -7.72%, ranked by percentage change.",
-          "sentiment": -0.513,
+          "headline": "ConocoPhillips (NYSE:COP): High Growth Momentum Meets Breakout Setup",
+          "summary": "High growth momentum screen combines strong earnings momentum and technical setup; ConocoPhillips scores 6/8/7 as a boundary breakout candidate.",
+          "sentiment": 0.935,
           "source": "Finnhub",
-          "published": "2026-10-20",
-          "url": "https://finnhub.io/api/news?id=e11728fc8f5fa19627c71da56097d365124708caa38ac808ec39585063e67696"
+          "published": "2026-12-01",
+          "url": "https://finnhub.io/api/news?id=181669dce75ef4c9b8903d9a2796282c522e2af5bd0538b787eca83796d60f15"
         },
         {
-          "headline": "DaVita HealthCare (DVA) Stock Moves -1.01%: What You Should Know",
-          "summary": "DaVita HealthCare (DVA) closed at $187.25 in the latest trading session, marking a -1.01% move from the prior day.",
-          "sentiment": 0.474,
+          "headline": "The Zacks Analyst Blog Highlights BP, Exxon Mobil and ConocoPhillips",
+          "summary": "BP, XOM and COP could benefit from elevated crude prices, with strong upstream assets, exploration successes and favorable production outlooks supporting growth prospects.",
+          "sentiment": 0.933,
           "source": "Finnhub",
-          "published": "2026-10-16",
-          "url": "https://finnhub.io/api/news?id=419934ef23a9819747e49c40638bec04a0613a81cda0fff0fe14413e9e6e30cd"
+          "published": "2026-11-30",
+          "url": "https://finnhub.io/api/news?id=3013b59374cb5a38f86f0d2458d1b3d15437e64ef75e9f5618a6a589ad229fde"
         },
         {
-          "headline": "S&P 500 Unusual Volume Movers for October 20",
-          "summary": "Ten S&P 500 stocks traded above their 50-day average volume on October 20, with gains in MSCI, Hasbro, Northrop, Hilton, 3M and Equifax and declines in GE, GM, DaVita and Baxter.",
-          "sentiment": -0.276,
+          "headline": "3 US Integrated Energy Stocks Riding on Favorable Industry Trends",
+          "summary": "Solid oil prices, a stable integrated business model and robust midstream operations make the Zacks Oil & Gas US Integrated industry's outlook bright. COP, OXY and CLMT will make the most of the favorable business scenario.",
+          "sentiment": 0.93,
           "source": "Finnhub",
-          "published": "2026-10-20",
-          "url": "https://finnhub.io/api/news?id=0cf2c5fe188493d656c8faf31d4633f820dfe5e9bbce24414fcde57b91bba2bd"
+          "published": "2026-11-25",
+          "url": "https://finnhub.io/api/news?id=ec48c342d75df50ba0a9a974f6c223caace016e2003dfaf8ef4294f4fbf12689"
         },
         {
-          "headline": "DaVita Responds to HHS Kidney Care National Plan, Reaffirms Commitment to Innovation, Access and Patient Choice",
-          "summary": "DaVita today issued the following statement in response to the U.S. Department of Health and Human Services' Kidney Care National Plan and related remarks regarding the future of kidney care:",
-          "sentiment": 0.084,
+          "headline": "Zacks Industry Outlook Highlights ConocoPhillips Occidental and Calumet",
+          "summary": "ConocoPhillips, Occidental and Calumet stand to benefit from strong crude prices, resilient midstream demand and favorable integrated energy industry trends.",
+          "sentiment": 0.924,
           "source": "Finnhub",
-          "published": "2026-10-20",
-          "url": "https://finnhub.io/api/news?id=75bfb7fec254f880a50977f4f5ca3543fa4ca258566cbef0ddc9861a269310b5"
+          "published": "2026-11-27",
+          "url": "https://finnhub.io/api/news?id=67f2e33977f3cf6f8403b5bf864e3f277bd9356569cbba4d33a0a70a5acc9b14"
         },
         {
-          "headline": "'HHS releases new kidney care plan' - Axios Exclusive",
-          "summary": "https://www.axios.com/2026/10/20/kidney-care-plan-kennedy",
-          "sentiment": 0.057,
+          "headline": "Chevron Advances Gorgon Stage 3 With Offshore Drilling Approval",
+          "summary": "CVX moves closer to securing long-term LNG supplies as offshore drilling clearance advances its A$3 billion Gorgon Stage 3 development in Australia.",
+          "sentiment": 0.922,
           "source": "Finnhub",
-          "published": "2026-10-20",
-          "url": "https://finnhub.io/api/news?id=6f36a9ca4ba5b97652b34869c72f9d812da30a43b44d13fb572cf06aad7660c3"
+          "published": "2026-11-30",
+          "url": "https://finnhub.io/api/news?id=6aef11bebcde4fcb7750ddee5a63a7c005eeefb5013582d973bc6be357208f4e"
         }
-      ],
-      "current_price": 160.32
+      ]
     }
   ]
 }
