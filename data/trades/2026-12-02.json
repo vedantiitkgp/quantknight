@@ -10,7 +10,14 @@
     "morning",
     "morning",
     "morning",
-    "morning"
+    "morning",
+    "midmorning",
+    "midmorning",
+    "midmorning",
+    "midmorning",
+    "midmorning",
+    "midmorning",
+    "midmorning"
   ],
   "entries": [
     {
@@ -940,6 +947,626 @@
         }
       ],
       "cost": 6720.0
+    },
+    {
+      "symbol": "CVX",
+      "direction": "LONG",
+      "trade_type": "swing",
+      "shares": 31,
+      "entry_price": 217.625,
+      "stop_loss": 208.32,
+      "target": 231.58,
+      "entry_date": "2026-12-02",
+      "entry_time": "15:39",
+      "composite_score": 65.10500841750842,
+      "verdict": "WATCH",
+      "reason": "SEPA_PULLBACK setup, score 65.1, RSI 56, EPS growth 180%",
+      "bull_thesis": "",
+      "bear_risks": "",
+      "full_memo": "",
+      "full_news": [
+        {
+          "headline": "The Oil Glut \u201cIs in the Forecast,\u201d Not the Data, Says Jeff Currie. Good News for Exxon and Chevron",
+          "summary": "Key TakeawaysExxonMobil stock fell 13. 8% in November, and Chevron fell with it, as Goldman Sachs forecasts a 2% oil surplus and a roughly $10 drop in Brent next year.",
+          "sentiment": -0.964,
+          "source": "Finnhub",
+          "published": "2026-12-01",
+          "url": "https://finnhub.io/api/news?id=56c0a84002f58a215ae4fdb5af2756fcaac7f64fd1985103aa91683186683150"
+        },
+        {
+          "headline": "4 Oil Stocks to Watch as Iraq Pushes for Higher OPEC Production Quota",
+          "summary": "Iraq's push for a higher OPEC oil production quota could unlock long-term upstream growth opportunities for Chevron, ExxonMobil, BP and TotalEnergies.",
+          "sentiment": 0.93,
+          "source": "Finnhub",
+          "published": "2026-11-30",
+          "url": "https://finnhub.io/api/news?id=67e433a45862384af060fa1f392178802cd39e2da6aa53caa2b3aec1a7833759"
+        },
+        {
+          "headline": "Sector Update: Energy Stocks Rise Monday Afternoon",
+          "summary": "Energy stocks were higher Monday afternoon, with the NYSE Energy Sector Index rising 1.3% and the St",
+          "sentiment": 0.924,
+          "source": "Finnhub",
+          "published": "2026-11-30",
+          "url": "https://finnhub.io/api/news?id=5a30db622acf3d8ebd6b11f635d1e76d08491cb84dc681b67d8bcf8b3758ff2b"
+        },
+        {
+          "headline": "Chevron Advances Gorgon Stage 3 With Offshore Drilling Approval",
+          "summary": "CVX moves closer to securing long-term LNG supplies as offshore drilling clearance advances its A$3 billion Gorgon Stage 3 development in Australia.",
+          "sentiment": 0.922,
+          "source": "Finnhub",
+          "published": "2026-11-30",
+          "url": "https://finnhub.io/api/news?id=6aef11bebcde4fcb7750ddee5a63a7c005eeefb5013582d973bc6be357208f4e"
+        },
+        {
+          "headline": "Chevron (CVX) Stock Trades At A Discount As Its 123% Run Continues",
+          "summary": "Chevron has been a powerful performer over the past few years, and a series of new oil and gas deals is putting even more attention on what investors are paying for its cash flows today. With the share price around recent highs, the key issue is whet",
+          "sentiment": 0.905,
+          "source": "Finnhub",
+          "published": "2026-11-30",
+          "url": "https://finnhub.io/api/news?id=24d6af7b0adb31f7c734d1cb788ca8e2cd71f2bfb339ea6b10fa9f18c9c44e6b"
+        },
+        {
+          "headline": "Better Dividend Stock for Retirees: Chevron vs. Noble",
+          "summary": "Key TakeawaysNoble Corporation yields 5. 1% to Chevron\u2019s 3.",
+          "sentiment": 0.898,
+          "source": "Finnhub",
+          "published": "2026-11-30",
+          "url": "https://finnhub.io/api/news?id=e33b280628f8c817732ba0e7d022583aa0422c75acaa85a5a77ebe610105e13c"
+        },
+        {
+          "headline": "Oil Prices Suffer Brutal Drop Not Seen Since 2020",
+          "summary": "A dramatic reversal could reshape the energy market's outlook.",
+          "sentiment": -0.891,
+          "source": "Finnhub",
+          "published": "2026-12-01",
+          "url": "https://finnhub.io/api/news?id=8076fe057a819b6fe111ace35490147fae983f218de2c43f972d26b5544a9c02"
+        },
+        {
+          "headline": "5 Oil Stocks to Watch as OPEC+ Leaves 2027 Wide Open",
+          "summary": "OPEC+ pushed its 2027 quotas to June and Brent is heading for its first monthly loss since June, so here are five oil stocks to watch.",
+          "sentiment": -0.863,
+          "source": "Finnhub",
+          "published": "2026-11-30",
+          "url": "https://finnhub.io/api/news?id=71125ddcb8f03e00551fc5d1c87ee7ebb6fb9087366defa5ee1474a1f503d9ad"
+        },
+        {
+          "headline": "The Zacks Analyst Blog Highlights Chevron, Lam Research, BlackRock and Utah Medical",
+          "summary": "Chevron, Lam Research and BlackRock show strong performance and growth opportunities, while Utah Medical's cash position and operational challenges shape its outlook.",
+          "sentiment": 0.862,
+          "source": "Finnhub",
+          "published": "2026-12-02",
+          "url": "https://finnhub.io/api/news?id=47ce2e2bda9ff293627ed45626008aedfb28855c860c3e4c9113179c1336091a"
+        },
+        {
+          "headline": "Coca-Cola Is the Third Best-Performing Dow Stock of 2026. Can It Keep the Streak Going in 2027?",
+          "summary": "Shares of this iconic beverage name have been stellar performers this year. But there\u2019s a \u201cbut.\u201d",
+          "sentiment": 0.856,
+          "source": "Finnhub",
+          "published": "2026-12-02",
+          "url": "https://finnhub.io/api/news?id=0bc86a6296fbaf7b543a25a4218dfad5db9f7276ee93a1ad322f21f8f64a8137"
+        }
+      ],
+      "cost": 6746.38
+    },
+    {
+      "symbol": "HST",
+      "direction": "LONG",
+      "trade_type": "swing",
+      "shares": 265,
+      "entry_price": 25.485,
+      "stop_loss": 24.3,
+      "target": 27.26,
+      "entry_date": "2026-12-02",
+      "entry_time": "15:39",
+      "composite_score": 64.26157407407408,
+      "verdict": "WATCH",
+      "reason": "SEPA_PULLBACK setup, score 64.3, RSI 57, EPS growth -57%",
+      "bull_thesis": "",
+      "bear_risks": "",
+      "full_memo": "",
+      "full_news": [
+        {
+          "headline": "Host Hotels vs VICI: Which Hospitality REIT Is the Better Buy?",
+          "summary": "HST benefits from rising RevPAR and stronger hotel EBITDA, while VICI offers predictable lease income and AFFO growth, despite tenant concentration and refinancing risks.",
+          "sentiment": 0.921,
+          "source": "Finnhub",
+          "published": "2026-11-30",
+          "url": "https://finnhub.io/api/news?id=28bd1ce3694f6f75a4753deea782fde02d7617ea6229b8c2f347db6b3386bfb6"
+        },
+        {
+          "headline": "Top Research Reports for Chevron, Lam Research & BlackRock",
+          "summary": "Today's top research reports highlight Chevron's upstream expansion, Lam Research's AI-driven opportunities and BlackRock's growing presence in private markets.",
+          "sentiment": 0.803,
+          "source": "Finnhub",
+          "published": "2026-12-01",
+          "url": "https://finnhub.io/api/news?id=da157a12a5cd4bec2ad5b98d7f46a3477f88fa104771408d295292c134fe5dd2"
+        },
+        {
+          "headline": "Truist Securities Maintains Buy on Host Hotels & Resorts, Raises Price Target to $29",
+          "summary": "Truist Securities  analyst Patrick Scholes   maintains Host Hotels &amp; Resorts (NASDAQ:HST) with a Buy and raises the price target from $27 to $29.",
+          "sentiment": 0.78,
+          "source": "Finnhub",
+          "published": "2026-12-01",
+          "url": "https://finnhub.io/api/news?id=072f6c8868119ac6fde665a4cc6e094b18a88a2fe00629e30937d91e78b8fcf4"
+        },
+        {
+          "headline": "HST or PSA: Which Is the Better Value Stock Right Now?",
+          "summary": "HST vs. PSA: Which Stock Is the Better Value Option?",
+          "sentiment": 0.013,
+          "source": "Finnhub",
+          "published": "2026-11-27",
+          "url": "https://finnhub.io/api/news?id=d97e56058fcbf17512545a5f5828c57894a0562b81acced833182f0a76dc05d5"
+        }
+      ],
+      "cost": 6753.53
+    },
+    {
+      "symbol": "VTRS",
+      "direction": "LONG",
+      "trade_type": "swing",
+      "shares": 338,
+      "entry_price": 19.945,
+      "stop_loss": 18.78,
+      "target": 21.69,
+      "entry_date": "2026-12-02",
+      "entry_time": "15:39",
+      "composite_score": 63.13152356902358,
+      "verdict": "WATCH",
+      "reason": "RSI_PULLBACK setup, score 63.1, RSI 55, EPS growth -154%",
+      "bull_thesis": "",
+      "bear_risks": "",
+      "full_memo": "",
+      "full_news": [
+        {
+          "headline": "Eton Pharmaceuticals (ETON) Stock Is Down 9.4% Today in Broad Market Selloff",
+          "summary": "Eton Pharmaceuticals fell 9.4% on Wednesday, Nov. 25, with no company-specific news, as a tech-led selloff weighed on the broader market.",
+          "sentiment": -0.968,
+          "source": "Finnhub",
+          "published": "2026-11-25",
+          "url": "https://finnhub.io/api/news?id=bd2e9d70891384d6340e74b4f03f092bd27600faad5d455f19708bada9db9474"
+        },
+        {
+          "headline": "Viatris: Strong Cash Flow, Improving Guidance, And Pacira Deal Strengthen The Bullish Case",
+          "summary": "Viatris (VTRS) stock is a Strong Buy, as Q3 adjusted EPS rose 6%, and 2026 EBITDA guidance targets $4.5 billion; a double-digit FCF yield supports upside.",
+          "sentiment": 0.938,
+          "source": "Finnhub",
+          "published": "2026-11-25",
+          "url": "https://finnhub.io/api/news?id=b9b2af26114037b22918065c95d8744afc714e1e0d8de6de8c393fff95cc1494"
+        },
+        {
+          "headline": "Mentari Therapeutics (MTRI) Stock Is Up 11.2% Today Without Company News",
+          "summary": "Mentari Therapeutics shares rose 11.2% on Friday, Nov. 27, without company-specific news, as the S&P 500 gained 1.2%.",
+          "sentiment": 0.929,
+          "source": "Finnhub",
+          "published": "2026-11-27",
+          "url": "https://finnhub.io/api/news?id=68192c1fdf7ee7014dda7d9150e4273e124f287c12ac5b065b27b1030252964e"
+        },
+        {
+          "headline": "Is Viatris (VTRS) A Bargain On Its Pacira Deal And Product Pipeline?",
+          "summary": "Viatris (VTRS) just tied its growth story to the racetrack by signing a multiyear deal as Official Global Pharmaceutical Partner of the Cadillac Formula 1 Team starting with the 2027 season. The partnership headlines arrive while Viatris shares have",
+          "sentiment": 0.928,
+          "source": "Finnhub",
+          "published": "2026-11-26",
+          "url": "https://finnhub.io/api/news?id=f19803f0750deb724c39e113e1cfb624b3137733016ca3a8372d6fd0934e9f78"
+        },
+        {
+          "headline": "Viatris (VTRS) Stock May Be Undervalued Following Its Pain Deal",
+          "summary": "Viatris has delivered a powerful run over the past few years, and recent news around its expanding portfolio puts fresh attention on what investors are paying for its sales today. With the share price at US$19.83 after a mixed few weeks, the key issu",
+          "sentiment": 0.911,
+          "source": "Finnhub",
+          "published": "2026-11-26",
+          "url": "https://finnhub.io/api/news?id=85599ce848167ab9323b98f2bfbba731a9e80328b475350ec0dd2be85ef59784"
+        },
+        {
+          "headline": "How Investors May Respond To Viatris (VTRS) Cadillac F1 Partnership",
+          "summary": "Cadillac Formula 1 Team and Viatris announced a multiyear agreement that makes Viatris the team\u2019s Official Global Pharmaceutical Partner from the 2027 season, alongside the firm\u2019s push into more complex medicines and over 100 planned product approval",
+          "sentiment": 0.9,
+          "source": "Finnhub",
+          "published": "2026-11-26",
+          "url": "https://finnhub.io/api/news?id=e559528d5089bf0ccd4aec0fcc3107ff5a4b05f6ce854d9d6554b7bf313d5e4f"
+        },
+        {
+          "headline": "David Einhorn Bought These 3 Dividend Stocks Last Quarter",
+          "summary": "Key TakeawaysDavid Einhorn\u2019s Greenlight Capital more than doubled its Comcast stake, added 55% to Viatris and opened a new position in SL Green Realty in the third quarter, its latest 13F shows. Comcast and Viatris both cover their dividends comforta",
+          "sentiment": 0.772,
+          "source": "Finnhub",
+          "published": "2026-11-27",
+          "url": "https://finnhub.io/api/news?id=a5d0a20716f816fda5d9a7d218ad56d95eb0b953a22d0f391e5293cc4872b715"
+        },
+        {
+          "headline": "Option Candidates For Dec. 2026: Earn 10-15% Annual Income Potentially",
+          "summary": "The analyst sees options selling as a potential 12%-15% annual income strategy that requires discipline, risk management, and due diligence.",
+          "sentiment": 0.148,
+          "source": "Finnhub",
+          "published": "2026-11-29",
+          "url": "https://finnhub.io/api/news?id=fb2208cf6907bde31604ec34f255f70fffd06077bbeb19af64feb75840c21ed0"
+        },
+        {
+          "headline": "Where Did Pfizer Stock Fall Behind Viatris?",
+          "summary": "Today's big story: Will The Nasdaq Jump Before Dec 31.",
+          "sentiment": 0.009,
+          "source": "Finnhub",
+          "published": "2026-11-30",
+          "url": "https://finnhub.io/api/news?id=83e6ec74e5fc25943e2d6bb58823eb2dbfb2e6c4c3c3e9f7e5607a9c82cc3cf7"
+        }
+      ],
+      "cost": 6741.41
+    },
+    {
+      "symbol": "BMY",
+      "direction": "LONG",
+      "trade_type": "swing",
+      "shares": 107,
+      "entry_price": 63.0285,
+      "stop_loss": 59.69,
+      "target": 68.04,
+      "entry_date": "2026-12-02",
+      "entry_time": "15:39",
+      "composite_score": 62.9375,
+      "verdict": "WATCH",
+      "reason": "SEPA_PULLBACK setup, score 62.9, RSI 56, EPS growth -2%",
+      "bull_thesis": "",
+      "bear_risks": "",
+      "full_memo": "",
+      "full_news": [
+        {
+          "headline": "Sector Update: Healthcare Stocks Fall Premarket Wednesday",
+          "summary": "Healthcare stocks were falling premarket Wednesday, with the State Street Health Care Select Sector",
+          "sentiment": -0.96,
+          "source": "Finnhub",
+          "published": "2026-11-25",
+          "url": "https://finnhub.io/api/news?id=b9179fd85a97da56c84ad07cb01dee07cde372ef74caf7b503d98a3b965753a6"
+        },
+        {
+          "headline": "Bristol Myers' Sotyktu Delivers Mixed Phase III Lupus Study Results",
+          "summary": "Bristol Myers' Sotyktu delivers mixed phase III lupus results, with one trial meeting its primary endpoint and another missing, complicating its expansion prospects.",
+          "sentiment": -0.929,
+          "source": "Finnhub",
+          "published": "2026-11-26",
+          "url": "https://finnhub.io/api/news?id=af4c79b2703bbe4879e4f9de38a3b0735a3baa5a17369d1f6e93725f7485e750"
+        },
+        {
+          "headline": "Pfizer and Bristol Myers Are Up About 20% This Year, but Their Dividends Face a Major Test",
+          "summary": "One drugmaker pays a fatter yield, the other has paid dividends for 94 straight years, and both are staring down patent expirations that can wipe out a blockbuster's sales in a single quarter. Which payout can retirees actually trust?",
+          "sentiment": -0.89,
+          "source": "Finnhub",
+          "published": "2026-11-27",
+          "url": "https://finnhub.io/api/news?id=cd6c26e70da1283c6919c18ef96f76b4c3de9d456064304c47551563ccc73104"
+        },
+        {
+          "headline": "Mastercard Among 15 Dividend Growth Companies To Announce Annual Dividend Increases In First Half Of December",
+          "summary": "Balchem, Eli Lilly, Raymond James, and Nucor could join Mastercard with double-digit dividend increases in early December.",
+          "sentiment": 0.854,
+          "source": "Finnhub",
+          "published": "2026-11-29",
+          "url": "https://finnhub.io/api/news?id=b68f74647f2f2851802eabca25384bd4826600632e30c3bd91002a3b972afea4"
+        },
+        {
+          "headline": "Alumis: Autoimmune Markets May Be Too Competitive To Make Room For Envu",
+          "summary": "Alumis is rated a Hold, as its Q4 2026 psoriasis NDA is on track, but twice-daily dosing, entrenched rivals, and funding constraints threaten sales.",
+          "sentiment": -0.842,
+          "source": "Finnhub",
+          "published": "2026-11-25",
+          "url": "https://finnhub.io/api/news?id=583a0a8c386f0db9d8d6b1b71dca10cdacbffa2648cc75876968ca53cb327021"
+        },
+        {
+          "headline": "4 Oncology Stocks to Watch This World Stomach Cancer Awareness Day",
+          "summary": "AZN, MRK, BMY and LLY advance gastric cancer care with marketed drugs and promising pipeline candidates targeting new treatment opportunities.",
+          "sentiment": 0.797,
+          "source": "Finnhub",
+          "published": "2026-11-30",
+          "url": "https://finnhub.io/api/news?id=15d1e02bca299d78bd611c6008247e7cabe00d9522e2b5521c4901c14cb4db3d"
+        },
+        {
+          "headline": "8 Barron's Big Better Bets (Than T-Bills) Outclass 15 'Safer' November DiviDogs",
+          "summary": "",
+          "sentiment": 0.73,
+          "source": "Finnhub",
+          "published": "2026-11-29",
+          "url": "https://finnhub.io/api/news?id=298792463dba94a1dcfaf31a912dea6cb429e182cde3b859c3c426830b6baafc"
+        },
+        {
+          "headline": "16% Upside for Pfizer? Guggenheim Thinks So, and Here\u2019s What It Would Take",
+          "summary": "Key TakeawaysGuggenheim rates Pfizer a Buy with a $33 target, 16% above the Nov. 24 close, after raising it from $31 following Pfizer\u2019s Nov.",
+          "sentiment": 0.617,
+          "source": "Finnhub",
+          "published": "2026-11-25",
+          "url": "https://finnhub.io/api/news?id=0a2a67b5d14cf21cbd23f36315f310f4080256a96c6379a420596d6fcf181669"
+        },
+        {
+          "headline": "Bristol-Myers Squibb Reports Mixed Phase 3 Trial Results for Sotyktu in Systemic Lupus Erythematosus",
+          "summary": "Bristol-Myers Squibb (NYSE:BMY) announced mixed topline results from two pivotal Phase 3 clinical trials evaluating Sotyktu (deucravacitinib) in adults with moderate-to-severe systemic lupus erythematosus (SLE), with one study meeting its primary end",
+          "sentiment": 0.607,
+          "source": "Finnhub",
+          "published": "2026-11-25",
+          "url": "https://finnhub.io/api/news?id=b6b79d76b856a0d76b620fb01b235a9b538d9769b56880b80b0a815155da3775"
+        },
+        {
+          "headline": "Medicare Expands Drug Price Negotiations to Part B, Sets New Prices for 2028",
+          "summary": "Medicare projects $9.2 billion in net savings by slashing prices 45% on 13 high-cost Part B and D drugs starting January 1, 2028.",
+          "sentiment": 0.335,
+          "source": "Finnhub",
+          "published": "2026-11-27",
+          "url": "https://finnhub.io/api/news?id=b211a4f6d5dbed2436244f975b404d6b8c405d9e7751d4fb9ac86d105b95e522"
+        }
+      ],
+      "cost": 6744.05
+    },
+    {
+      "symbol": "MO",
+      "direction": "LONG",
+      "trade_type": "swing",
+      "shares": 88,
+      "entry_price": 76.735,
+      "stop_loss": 73.34,
+      "target": 81.83,
+      "entry_date": "2026-12-02",
+      "entry_time": "15:39",
+      "composite_score": 62.75694444444444,
+      "verdict": "WATCH",
+      "reason": "RSI_PULLBACK setup, score 62.8, RSI 55, EPS growth 6%",
+      "bull_thesis": "",
+      "bear_risks": "",
+      "full_memo": "",
+      "full_news": [
+        {
+          "headline": "Philip Morris Short Interest Falls As Bears Retreat From September Peak",
+          "summary": "Philip Morris International Inc. (NYSE:PM) short sellers pulled back from their positions.Short interest fell 6.07% to 13.97 million shares as of the Nov. 13 settlement date, from 14.88 million at the Oct. 30 report.",
+          "sentiment": -0.967,
+          "source": "Finnhub",
+          "published": "2026-12-01",
+          "url": "https://finnhub.io/api/news?id=0bb7d142d2572eb71fdf03d62fbd4456782295cf889540b32746d62f68a687f7"
+        },
+        {
+          "headline": "Can Altria's Marlboro Cowboy Cut Strengthen Its Premium Position?",
+          "summary": "MO's Marlboro Cowboy Cut helps lift premium cigarette share as it targets price-sensitive smokers amid inflation and rising discount competition.",
+          "sentiment": 0.941,
+          "source": "Finnhub",
+          "published": "2026-12-01",
+          "url": "https://finnhub.io/api/news?id=d0756399675a27ad7029f9479c1bd9f4a2365f856d73e4f83ea549f1fbe377c2"
+        },
+        {
+          "headline": "How Investors Are Reacting To Altria Group (MO) Profit From Cigarette Exports",
+          "summary": "Altria Group reported quarterly revenue growth and higher net income for the September 2026 quarter, supported by stronger contract manufactured cigarette exports and healthier trading activity in its shares. Exported cigarettes are generating duty d",
+          "sentiment": 0.94,
+          "source": "Finnhub",
+          "published": "2026-12-01",
+          "url": "https://finnhub.io/api/news?id=7cd5169bf3197c219d689a966050527fc719064d4faf92ef38bbb538b04f0414"
+        },
+        {
+          "headline": "Can Altria's Expanding Export Business Unlock Earnings Growth?",
+          "summary": "MO's surging cigarette exports and rising duty drawback benefits are fueling smokeable products' profitability, with further financial gains expected.",
+          "sentiment": 0.937,
+          "source": "Finnhub",
+          "published": "2026-11-30",
+          "url": "https://finnhub.io/api/news?id=2abcc22fd84431a7fd39a8b6a2615b1fa1af31a9b34f38360ec4ff4784420b73"
+        },
+        {
+          "headline": "Can Hershey Regain Volume Momentum as Pricing Normalizes?",
+          "summary": "Hershey sees early signs of volume recovery as pricing moderates, with targeted promotions, innovation and brand investments poised to support demand.",
+          "sentiment": 0.933,
+          "source": "Finnhub",
+          "published": "2026-11-30",
+          "url": "https://finnhub.io/api/news?id=405b8885a096f9ed4e43f8c493fe15f605a8e63d0ce22bf58835653a18fe1994"
+        },
+        {
+          "headline": "Altria Has Until Christmas Eve to Bid for $34 Billion Imperial Brands",
+          "summary": "Marlboro's maker just admitted it is eyeing a global rival, yet it has no price, no partner, and a clock running down. A heavy dividend and a possible Japanese competitor could turn this expansion into a trap for Altria shareholders.",
+          "sentiment": -0.925,
+          "source": "Finnhub",
+          "published": "2026-11-27",
+          "url": "https://finnhub.io/api/news?id=6b95fd7a65f89a43e12b935a7ac5d3e04cff48de4f73115b5ab5b1f8c6bf9b40"
+        },
+        {
+          "headline": "European Stocks Close Higher Friday as Mining, Tech, Banking Shares Advance",
+          "summary": "European stock markets closed higher Friday as mining, tech and banking shares advanced. The Stox",
+          "sentiment": 0.92,
+          "source": "Finnhub",
+          "published": "2026-11-27",
+          "url": "https://finnhub.io/api/news?id=e1d58e04f2726e8c1499752d68519a6f9162bd8ffb5801f6f861e642ab7fa572"
+        },
+        {
+          "headline": "Altria Group (MO), What Is Behind The Latest Attention?",
+          "summary": "Altria Group stock reacts to recent trading shift and earnings update Altria Group (MO) is back in focus after shares moved higher on November 27, 2026, as traders weighed that price action against fresh quarterly revenue and net income figures. Rece",
+          "sentiment": 0.915,
+          "source": "Finnhub",
+          "published": "2026-12-02",
+          "url": "https://finnhub.io/api/news?id=93b404719137047bb703a69ff71182db7c283bc4fa7fad721e5d9e1acb1a65e2"
+        },
+        {
+          "headline": "Altria's Latest Takeover Plans Raise Big Dividend Question",
+          "summary": "A major expansion could test the company's financial flexibility.",
+          "sentiment": -0.9,
+          "source": "Finnhub",
+          "published": "2026-11-27",
+          "url": "https://finnhub.io/api/news?id=49ac7d11835d384ced8e982d20495682e551033c8a89078b0ddae141826476a2"
+        },
+        {
+          "headline": "These 3 Dividend Stocks Yield More Than 5%, but Their Core Businesses Are Shrinking",
+          "summary": "A fat yield can hide a business that is quietly losing the customers who fund it. Three income favorites pay over 5%, but one of them already hands out more than it earns, and the clues are in the quarterly numbers.",
+          "sentiment": -0.893,
+          "source": "Finnhub",
+          "published": "2026-11-30",
+          "url": "https://finnhub.io/api/news?id=f14c545e3818109cfdfcf3de30f903f451888a26ff244913bf1c3e2471401a45"
+        }
+      ],
+      "cost": 6752.68
+    },
+    {
+      "symbol": "RVTY",
+      "direction": "LONG",
+      "trade_type": "swing",
+      "shares": 43,
+      "entry_price": 155.98,
+      "stop_loss": 142.9,
+      "target": 175.6,
+      "entry_date": "2026-12-02",
+      "entry_time": "15:39",
+      "composite_score": 62.743055555555564,
+      "verdict": "WATCH",
+      "reason": "RSI_PULLBACK setup, score 62.7, RSI 53, EPS growth 34%",
+      "bull_thesis": "",
+      "bear_risks": "",
+      "full_memo": "",
+      "full_news": [
+        {
+          "headline": "Why Revvity (RVTY) Is Getting Attention Now",
+          "summary": "Revvity (RVTY) is back in focus after management lifted its margin outlook for a third straight quarter, as investors weigh improving profitability against the firm\u2019s still wide operating margin gap versus peers. Revvity\u2019s recent margin guidance has",
+          "sentiment": 0.94,
+          "source": "Finnhub",
+          "published": "2026-12-01",
+          "url": "https://finnhub.io/api/news?id=9acacc39912d1f3e0e60e0860c5ff540cdd317f7fb192f263ee6b12239a26fff"
+        },
+        {
+          "headline": "Is Revvity (RVTY) Fully Priced After Its Margin Outlook Lift?",
+          "summary": "Revvity has delivered a strong multi year share price gain, and the question now is whether the current valuation is properly supported by the cash the business is expected to generate. With the stock near recent highs, investors are asking if the pr",
+          "sentiment": 0.905,
+          "source": "Finnhub",
+          "published": "2026-12-01",
+          "url": "https://finnhub.io/api/news?id=28b1499b0a43a4ad6fd5b57146ac61cab459f03d381a7cae54db964224621ec5"
+        },
+        {
+          "headline": "Did Raised Margin Outlook Just Shift Revvity (RVTY) Investment Narrative?",
+          "summary": "Revvity has reported an operating margin of 12.6% compared with a peer middle of 20.4%. The latest quarter showed a 13.1% margin and free cash flow of US$590 million, alongside lower total debt. The repeated upgrade to management\u2019s margin outlook and",
+          "sentiment": 0.89,
+          "source": "Finnhub",
+          "published": "2026-12-01",
+          "url": "https://finnhub.io/api/news?id=3ea735f72daf44fb5f6eed0c5d11eda224e0910bc0b312d33053b8190cb9c484"
+        },
+        {
+          "headline": "Here's Why You Should Add Revvity Stock to Your Portfolio Now",
+          "summary": "Revvity's improving demand, AI-driven research opportunities, software innovation and stronger Diagnostics outlook support its growth prospects.",
+          "sentiment": 0.874,
+          "source": "Finnhub",
+          "published": "2026-11-25",
+          "url": "https://finnhub.io/api/news?id=80eb24e219be35537d6ac42d1b0357aea697e539b804bfcf5c2100089fc13739"
+        },
+        {
+          "headline": "If You Ran Revvity, What Would You Fix?",
+          "summary": "If you own Revvity, the last five years have been hard to watch. The shares returned -18.5% in that time, counting dividends. The S&P 500 returned 64.5%. A 50.3% gain over the past year has not closed that gap.",
+          "sentiment": 0.473,
+          "source": "Finnhub",
+          "published": "2026-11-26",
+          "url": "https://finnhub.io/api/news?id=0bdeaec6b10ff73f4389e986eb4d1c6a77113d443773aa34079455afeed31c20"
+        },
+        {
+          "headline": "Allspring Special Mid Cap Value Fund Q3 2026 Performance And Attribution",
+          "summary": "Contributors include Valero Energy, Charles River Laboratories International, Okta, Revvity and Labcorp Holdings.",
+          "sentiment": 0.045,
+          "source": "Finnhub",
+          "published": "2026-11-27",
+          "url": "https://finnhub.io/api/news?id=16a06982579601d66a296e812d78398b01acae25520c1a04a7c51ef34b9cf54e"
+        },
+        {
+          "headline": "If You Ran Revvity, Which Fix Pays $229 Million?",
+          "summary": "Today's big story: Will The Nasdaq Jump Before Dec 31.",
+          "sentiment": 0.011,
+          "source": "Finnhub",
+          "published": "2026-11-30",
+          "url": "https://finnhub.io/api/news?id=b6cb8d9de5bb1e5e6f2e552c4b7d32b1282c18ca318029afc413ff18822e28c7"
+        }
+      ],
+      "cost": 6707.14
+    },
+    {
+      "symbol": "PFE",
+      "direction": "LONG",
+      "trade_type": "swing",
+      "shares": 235,
+      "entry_price": 28.7497,
+      "stop_loss": 27.49,
+      "target": 30.64,
+      "entry_date": "2026-12-02",
+      "entry_time": "15:39",
+      "composite_score": 61.94212962962962,
+      "verdict": "WATCH",
+      "reason": "RSI_PULLBACK setup, score 61.9, RSI 52, EPS growth -8%",
+      "bull_thesis": "",
+      "bear_risks": "",
+      "full_memo": "",
+      "full_news": [
+        {
+          "headline": "Vaxcyte Crashes On Comparison To Pfizer. Why It Might Be A Rash Move.",
+          "summary": "Vaxcyte stock crashed Tuesday as investors compared its pneumococcal vaccine test results to Pfizer's Prevnar 20.",
+          "sentiment": -0.953,
+          "source": "Finnhub",
+          "published": "2026-12-01",
+          "url": "https://finnhub.io/api/news?id=ba8cfd126b661702face3c1127dccd8797e7f774e8c279dc9b54c2d0c4243bb9"
+        },
+        {
+          "headline": "Vaxcyte Stock Sinks After Vaccine Trial Results. Wall Street Is More Optimistic.",
+          "summary": "Vaxcyte\u2019s experimental vaccine for infants falls short of some key immune-response benchmarks when compared with Pfizer\u2019s vaccine.",
+          "sentiment": -0.953,
+          "source": "Finnhub",
+          "published": "2026-12-01",
+          "url": "https://finnhub.io/api/news?id=e095a4482296f1b1cfce1d11cdf85bccac1866d08e867cdeb82d4ee8bb25a034"
+        },
+        {
+          "headline": "Vaxcyte Stocks Plunge 22.72% as Infant Vaccine Misses on Four Serotypes",
+          "summary": "VAX-31's optimized dose met benchmarks on 27 serotypes but fell short on 6A, 6B, 12F and 18C versus Pfizer's Prevnar 20.",
+          "sentiment": -0.951,
+          "source": "Finnhub",
+          "published": "2026-12-01",
+          "url": "https://finnhub.io/api/news?id=5bff094e4ef00857a397ffc54edd9d5c0d7d3bdca262906c2e698731b2f5e8ef"
+        },
+        {
+          "headline": "Vaxcyte\u2019s Bid to Outdo Pfizer\u2019s Pneumonia Vaccine Hits a Setback",
+          "summary": "Vaxcyte\u2019s experimental vaccine for infants falls short of some key immune-response benchmarks when compared with Pfizer\u2019s vaccine.",
+          "sentiment": -0.947,
+          "source": "Finnhub",
+          "published": "2026-12-01",
+          "url": "https://finnhub.io/api/news?id=81586f26f5963435a0bdaca56051ddd55144d1fe2d4fc62911b7e4633e907992"
+        },
+        {
+          "headline": "DVY Vs. SPHD: Dividend Growth Beats A Higher Yield",
+          "summary": "DVY ETF is rated buy over the SPHD through 2027, citing cheaper holdings, faster expected earnings growth, and historically stronger dividend growth.",
+          "sentiment": 0.944,
+          "source": "Finnhub",
+          "published": "2026-11-27",
+          "url": "https://finnhub.io/api/news?id=db599f2a00d61b4623e040b4b9c0acf6474a00768ad2c3535612f22532f42f1e"
+        },
+        {
+          "headline": "Lundbeck notches key win for seizure drug acquired in multibillion-dollar deal",
+          "summary": "Developed by Longboard Pharmaceuticals, the drug proved significantly better than a placebo at reducing monthly seizures in people with developmental and epileptic encephalopathies.",
+          "sentiment": 0.934,
+          "source": "Finnhub",
+          "published": "2026-12-01",
+          "url": "https://finnhub.io/api/news?id=700b665561204f7ac10c9cc998eb4d6ac67fda115c52080439abb803040d6336"
+        },
+        {
+          "headline": "Kymera Therapeutics\u2019 Oral Eczema Drug Meets Phase 2b Goal, Setting Up Phase 3 Push",
+          "summary": "Kymera Therapeutics (NASDAQ:KYMR) said its experimental once-daily oral treatment KT-621 met the primary endpoint in a Phase 2b trial for moderate to severe atopic dermatitis, with all three doses producing statistically significant improvements in d",
+          "sentiment": 0.933,
+          "source": "Finnhub",
+          "published": "2026-11-27",
+          "url": "https://finnhub.io/api/news?id=26032f40df9234d88ad858c8f844279b0aa985cfd7d97e90f1233cd7d09c8a16"
+        },
+        {
+          "headline": "What Led ABBV's Oncology Franchise to Return to Growth in Q3?",
+          "summary": "AbbVie's oncology franchise returned to growth in Q3 as strong Venclexta, Elahere and Epkinly sales offset continued Imbruvica declines.",
+          "sentiment": 0.93,
+          "source": "Finnhub",
+          "published": "2026-11-27",
+          "url": "https://finnhub.io/api/news?id=743181ddbaa0deb96c2c3912fb2ddf18cf401395459258991b45ebe847bdb198"
+        },
+        {
+          "headline": "Pfizer (PFE) Holds Its Infant Pneumonia Vaccine Edge After Rival Setback",
+          "summary": "Pfizer (NYSE:PFE) maintained an edge in pediatric pneumonia vaccines after Vaxcyte\u2019s infant shot missed key immune-response targets against Pfizer\u2019s product. Vaxcyte reported that its experimental candidate did not show superior immune responses in h",
+          "sentiment": -0.929,
+          "source": "Finnhub",
+          "published": "2026-12-02",
+          "url": "https://finnhub.io/api/news?id=2261d885734b50282f5ed7f5e0da00f97ff6cc7a571e1c1ea93af988b6973e65"
+        },
+        {
+          "headline": "Eli Lilly Is Up 30% in a Year. UBS Sees Another 23%, and It\u2019s Looking Past Obesity",
+          "summary": "Key TakeawaysUBS raised its Eli Lilly price target to $1,720 from $1,625 and kept its Buy rating. That\u2019s the highest target on the Street and 23% above the price.",
+          "sentiment": 0.913,
+          "source": "Finnhub",
+          "published": "2026-12-01",
+          "url": "https://finnhub.io/api/news?id=d8c218fca883325692322049400decfc772948b1ce4f4770f74c0f7468b4641a"
+        }
+      ],
+      "cost": 6756.18
     }
   ],
   "exits": [
@@ -975,11 +1602,22 @@
       "pnl_pct": -13.79,
       "reason": "stop-loss hit",
       "close_date": "2026-12-02"
+    },
+    {
+      "symbol": "SWKS",
+      "direction": "LONG",
+      "shares": 1,
+      "entry_price": 81.285,
+      "exit_price": 79.34,
+      "pnl_dollars": -1.95,
+      "pnl_pct": -2.39,
+      "reason": "stop-loss hit",
+      "close_date": "2026-12-02"
     }
   ],
-  "realized_pnl": -1726.97,
+  "realized_pnl": -1728.92,
   "unrealized_pnl": -1988.65,
   "daily_pnl": 0.0,
-  "cumulative_pnl": -16585.13,
+  "cumulative_pnl": -16587.08,
   "total_equity": 135141.84
 }
