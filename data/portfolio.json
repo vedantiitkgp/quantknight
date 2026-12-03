@@ -1,9 +1,9 @@
 {
   "total_capital": 150000.0,
-  "cash": 15164.21,
+  "cash": 1924.3,
   "total_equity": 135141.84,
   "cumulative_pnl": -16587.08,
-  "as_of": "2026-12-02T15:39:19.900219",
+  "as_of": "2026-12-03T16:09:09.626359",
   "positions": [
     {
       "symbol": "NUE",
@@ -733,7 +733,7 @@
       "trade_type": "swing",
       "shares": 32,
       "entry_price": 206.28,
-      "stop_loss": 177.56,
+      "stop_loss": 206.28,
       "target": 249.36,
       "entry_date": "2026-12-02",
       "entry_time": "14:30",
@@ -1733,6 +1733,204 @@
           "source": "Finnhub",
           "published": "2026-12-01",
           "url": "https://finnhub.io/api/news?id=d8c218fca883325692322049400decfc772948b1ce4f4770f74c0f7468b4641a"
+        }
+      ]
+    },
+    {
+      "symbol": "MRNA",
+      "direction": "LONG",
+      "trade_type": "swing",
+      "shares": 28,
+      "entry_price": 236.11,
+      "stop_loss": 200.03,
+      "target": 290.23,
+      "entry_date": "2026-12-03",
+      "entry_time": "16:09",
+      "composite_score": 65.21099744245524,
+      "verdict": "WATCH",
+      "reason": "RSI_PULLBACK setup, score 65.2, RSI 54, EPS growth 181%",
+      "bull_thesis": "",
+      "bear_risks": "",
+      "full_memo": "",
+      "full_news": [
+        {
+          "headline": "Tevogen (TVGN) Stock Is Down 15.8% Today Without Company News",
+          "summary": "Tevogen shares fell 15.8% on Friday, Nov. 27, with no company-specific news to explain the drop.",
+          "sentiment": -0.968,
+          "source": "Finnhub",
+          "published": "2026-11-27",
+          "url": "https://finnhub.io/api/news?id=ae5ad4cdad622b48ce33d221f1bd62e0f8f762e1f865d9f6f0d817256e1e7654"
+        },
+        {
+          "headline": "Vertex (VRTX) Stock Falls 7.3% Premarket Without Company News",
+          "summary": "Vertex shares fell 7.3% in premarket trading on Friday, Nov. 27, without company-specific news, while the broader market rose.",
+          "sentiment": -0.96,
+          "source": "Finnhub",
+          "published": "2026-11-27",
+          "url": "https://finnhub.io/api/news?id=6929e5aea8d527563a561b6d0d028419d4706b93bb26588435d784b1362d8e3e"
+        },
+        {
+          "headline": "Vertex Pharmaceuticals Up 22% in 6 Months: How to Play the Stock?",
+          "summary": "Vertex gains from strong CF drug demand, with Alyftrek nine-month 2026 sales surging 272.2% year over year.",
+          "sentiment": 0.939,
+          "source": "Finnhub",
+          "published": "2026-11-30",
+          "url": "https://finnhub.io/api/news?id=ead02e5b729e52c63247dbaa74da578ccb61f2b90987d9ad0cdc17bb0a72e1d4"
+        },
+        {
+          "headline": "Nvidia Slides 3% on Subpoenas, Health Care Rallies: Stock Market Today",
+          "summary": "Nvidia falls on DOJ chip-smuggling subpoenas, dragging tech, while Amgen led a health care rally and Marvell, MongoDB earnings drew sellers.",
+          "sentiment": -0.936,
+          "source": "Finnhub",
+          "published": "2026-12-02",
+          "url": "https://finnhub.io/api/news?id=d6490e5f62619c11c6b221ab1f0f06ff5ed3cd063702b166430eef90931d391c"
+        },
+        {
+          "headline": "Moderna vs. Pfizer: Which Vaccine Stock Offers More Upside?",
+          "summary": "MRNA's expanding oncology pipeline and promising cancer therapy could drive further upside, but its significant valuation premium remains a key consideration.",
+          "sentiment": 0.923,
+          "source": "Finnhub",
+          "published": "2026-11-26",
+          "url": "https://finnhub.io/api/news?id=35b49f6632a4e506021a85df13a0d89bd554a9fd5dd1a264cb675fc334e80637"
+        },
+        {
+          "headline": "Moderna Soars 17% in a Week as Money Rotates Into Biotech. Now Comes the Kidney Cancer Test",
+          "summary": "Key TakeawaysModerna shares rose 17% in the past week, more than double the Nasdaq 100\u2019s gain, on a market rally and a rotation into biotech. Kidney cancer data on intismeran, the vaccine Moderna shares with Merck, could come as soon as year-end, alo",
+          "sentiment": 0.92,
+          "source": "Finnhub",
+          "published": "2026-11-28",
+          "url": "https://finnhub.io/api/news?id=3bb3f1f49f0acc71af21c1d6c595ab7364b39094412bddaa3250185e059665e7"
+        },
+        {
+          "headline": "Time To Buy These Leading Stocks",
+          "summary": "Thanks to the price action on Wednesday and Friday, last week ended with leading and lagging stocks bouncing. The trading pattern of suggests that the market has put in a tradable low.",
+          "sentiment": -0.917,
+          "source": "Finnhub",
+          "published": "2026-11-30",
+          "url": "https://finnhub.io/api/news?id=5bfc508c79fd287f79d8ca9c3769626d4402024882435c75e52cb48bfa228b67"
+        },
+        {
+          "headline": "Moderna Stock Is Up More Than 700% in 12 Months. Where Will It Be in 5 Years?",
+          "summary": "Moderna is showing it can expand beyond the coronavirus vaccine.",
+          "sentiment": 0.911,
+          "source": "Finnhub",
+          "published": "2026-12-01",
+          "url": "https://finnhub.io/api/news?id=7dba7e7a49f0bb3ef9bfe7c7671fa73aa3d7b60593b5b8bc2df423ef85d87b90"
+        },
+        {
+          "headline": "What Would You Have Needed To See In Moderna?",
+          "summary": "Moderna stock closed at about $244 on Monday, Nov 30, up from $25 on Nov 26, 2025. That is a gain of about 875% in a year, while the S&P 500 returned about 9% over the same dates. The biggest single jump came on Aug 19, 2026, when the stock nearly tr",
+          "sentiment": 0.889,
+          "source": "Finnhub",
+          "published": "2026-12-01",
+          "url": "https://finnhub.io/api/news?id=4ebbe3c540e0c1f96ea9ea4a2be722a68815f53ad3cd702434df4f37595f0082"
+        },
+        {
+          "headline": "Moderna (MRNA) Could Be 10% Overvalued As Conference Spotlight Returns",
+          "summary": "Moderna stock moves after conference spotlight Moderna (MRNA) has been back in focus after investor attention picked up around its upcoming presentations at the UBS Global Technology and AI Conference and the Piper Sandler Healthcare Conference in ea",
+          "sentiment": 0.887,
+          "source": "Finnhub",
+          "published": "2026-12-03",
+          "url": "https://finnhub.io/api/news?id=ac8da5c08c5185f60a83910900f13f50f49cbcbf84f10fbec288a06508dc61df"
+        }
+      ]
+    },
+    {
+      "symbol": "GRMN",
+      "direction": "LONG",
+      "trade_type": "swing",
+      "shares": 23,
+      "entry_price": 288.21,
+      "stop_loss": 270.5,
+      "target": 314.78,
+      "entry_date": "2026-12-03",
+      "entry_time": "16:09",
+      "composite_score": 64.50493561268902,
+      "verdict": "WATCH",
+      "reason": "RSI_PULLBACK setup, score 64.5, RSI 54, EPS growth 35%",
+      "bull_thesis": "",
+      "bear_risks": "",
+      "full_memo": "",
+      "full_news": [
+        {
+          "headline": "Garmin (GRMN) Could Be 5% Undervalued On Raised Full Year Guidance",
+          "summary": "Garmin earnings beat sets tone for guidance shift Garmin (GRMN) moved into focus after third quarter 2026 results topped estimates, with pro forma earnings of $2.76 per share and net sales up 12%, prompting higher full year revenue, earnings, and mar",
+          "sentiment": 0.936,
+          "source": "Finnhub",
+          "published": "2026-11-28",
+          "url": "https://finnhub.io/api/news?id=877ec2c4a16ac329d3c0c5dbdde1fa314c20ae697734581d380850fd45a4a3fd"
+        },
+        {
+          "headline": "What Garmin Earnings Beat Means For Shareholders",
+          "summary": "Garmin reported third quarter 2026 pro forma earnings of $2.76 per share, ahead of estimates, with net sales rising 12% and full year revenue guidance lifted to about $8.15b alongside higher margin targets. New launches across fitness, outdoor, aviat",
+          "sentiment": 0.934,
+          "source": "Finnhub",
+          "published": "2026-11-28",
+          "url": "https://finnhub.io/api/news?id=bc97c3b27a406d2a80df36adff845d186d3e0cece49051b308d8f8091154508c"
+        },
+        {
+          "headline": "Garmin (NYSE:GRMN) Offers Dividend Investors a Quality Payout Backed by Strong Profitability and Health",
+          "summary": "Garmin clears ChartMill's Best Dividend Stocks screen with a 7/10 dividend rating, 9/10 profitability and health, and a sustainable 2.41% yield.",
+          "sentiment": 0.927,
+          "source": "Finnhub",
+          "published": "2026-11-26",
+          "url": "https://finnhub.io/api/news?id=a1ecdcb35440aec77f90154388bac0019d2ff1ef1b30c33b2f52bfb0fb40e905"
+        },
+        {
+          "headline": "Garmin (GRMN) Down 0.1% Since Last Earnings Report: Can It Rebound?",
+          "summary": "Garmin (GRMN) reported earnings 30 days ago. What's next for the stock? We take a look at earnings estimates for some clues.",
+          "sentiment": -0.909,
+          "source": "Finnhub",
+          "published": "2026-11-27",
+          "url": "https://finnhub.io/api/news?id=470c070067042f6117982b358970ab047f7b7d516b762c5bd51770bd0dc3e097"
+        },
+        {
+          "headline": "Garmin (GRMN) Stock Could Be Undervalued Despite Its 145% Run",
+          "summary": "Garmin has delivered strong share-price gains in recent years, and that kind of run naturally raises a blunt question for new and existing holders alike. Is the current valuation still grounded in the cash flows this business is expected to produce,",
+          "sentiment": 0.876,
+          "source": "Finnhub",
+          "published": "2026-11-28",
+          "url": "https://finnhub.io/api/news?id=0984ce151a0ce059cfcd90b20791dc002009252f022d42d38a6d522c635eff6b"
+        },
+        {
+          "headline": "Garmin (GRMN) Unveils GDM 450 For General Aviation Cockpits",
+          "summary": "Garmin (NYSE:GRMN) has introduced the GDM 450, a new digital panel mount DME for general aviation aircraft. The GDM 450 features a bright color display aimed at improving distance and navigation readouts for pilots. The unit is intended for Part 23 g",
+          "sentiment": 0.413,
+          "source": "Finnhub",
+          "published": "2026-12-02",
+          "url": "https://finnhub.io/api/news?id=85b8ae2b19bd919ff62f5381d70406fdaff9c30843c1c6a8e787167472dfe28f"
+        },
+        {
+          "headline": "Garmin unveils GDM 450 panel-mount DME with bright color display",
+          "summary": "Garmin (NYSE: GRMN) today announced the GDM 450, a digital, solid-state, panel-mount distance measuring equipment (DME) system designed for Part 23 general aviation aircraft. Featuring a built-in color display, the GDM 450 can operate as a standalone",
+          "sentiment": 0.249,
+          "source": "Finnhub",
+          "published": "2026-12-01",
+          "url": "https://finnhub.io/api/news?id=3a9d981f9decf91c21983a66e1281a9f511f51924a78b47f7e0730597ea7e6a0"
+        },
+        {
+          "headline": "The Dealmaking 3:  Nike-Chicago Marathon Deal, LaLiga-Verizon, Trackman at Sawgrass",
+          "summary": "This week of The Dealmaking 3 with \u201cThe Sports Professor\u201d Rick Horrow features NIKE, Inc. (NYSE: NKE) and the Chicago Marathon extending their partnership through 2036, LaLiga and Verizon Communications Inc. (NYSE: VZ) renewing their U.S. and Canada",
+          "sentiment": 0.119,
+          "source": "Finnhub",
+          "published": "2026-11-30",
+          "url": "https://finnhub.io/api/news?id=8b3abeb0101b742ebd92e19fc668850ab3f659f7e942c2d3ec3b430edd7073a0"
+        },
+        {
+          "headline": "Management Raised the Bar For Garmin Stock; Does The Chart Agree?",
+          "summary": "For questions about this article or underlying research, email help@trefis.com.",
+          "sentiment": 0.048,
+          "source": "Finnhub",
+          "published": "2026-12-03",
+          "url": "https://finnhub.io/api/news?id=7a204e055121b910f1c70370a53ac5d3fd34f5eef4a33ada5bf8c9edb6fbb111"
+        },
+        {
+          "headline": "Retiring Healthy: A Sensor Or A Weight-Loss Drug? Investors Price Them The Same",
+          "summary": "Today's big story: Anthropic Broke Its $83 IPO Price. What Did Facebook Do Next.",
+          "sentiment": -0.014,
+          "source": "Finnhub",
+          "published": "2026-11-26",
+          "url": "https://finnhub.io/api/news?id=2d68d518a5b34a39d403bf803d16306540d15c2feea1e1427f398ee48de529ce"
         }
       ]
     }
