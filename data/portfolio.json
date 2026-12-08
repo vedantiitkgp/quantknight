@@ -1,9 +1,9 @@
 {
   "total_capital": 150000.0,
   "cash": 37.47,
-  "total_equity": 136972.23,
-  "cumulative_pnl": -13027.77,
-  "as_of": "2026-12-05T02:38:11.210134",
+  "total_equity": 135848.77,
+  "cumulative_pnl": -14151.23,
+  "as_of": "2026-12-08T03:09:24.038049",
   "positions": [
     {
       "symbol": "NUE",
@@ -103,7 +103,7 @@
           "url": "https://finnhub.io/api/news?id=286910500e3b67b70960c05cc1a786afec86422fe14992353fe353fbbcdc16a2"
         }
       ],
-      "current_price": 274.16
+      "current_price": 266.56
     },
     {
       "symbol": "MRK",
@@ -203,7 +203,7 @@
           "url": "https://finnhub.io/api/news?id=e1edfeb2d3d1b855f41641b69760edc6c7630a45db8b820a950c2052acbfe992"
         }
       ],
-      "current_price": 144.56
+      "current_price": 143.05
     },
     {
       "symbol": "APA",
@@ -303,7 +303,7 @@
           "url": "https://finnhub.io/api/news?id=2892e2c0662ec2e15604396f228e6eeed11e025b21a5e4a47889e43ecf39dfa1"
         }
       ],
-      "current_price": 45.36
+      "current_price": 44.37
     },
     {
       "symbol": "EOG",
@@ -403,7 +403,7 @@
           "url": "https://finnhub.io/api/news?id=b553d96fad176f1beb4c3dff738e0177bef6cdda09a6b7727eed7bfe70d98c38"
         }
       ],
-      "current_price": 149.91
+      "current_price": 149.61
     },
     {
       "symbol": "HAS",
@@ -503,7 +503,7 @@
           "url": "https://finnhub.io/api/news?id=7e581d72d89fd914d9abb3815981b5ffef48c2554c4de16719d2a1f62f5d553c"
         }
       ],
-      "current_price": 112.62
+      "current_price": 114.04
     },
     {
       "symbol": "LLY",
@@ -603,7 +603,7 @@
           "url": "https://finnhub.io/api/news?id=06b0439485649409b1761ff712ade8b9c4e50a76e4a6a9bdf4829b90eeeefb35"
         }
       ],
-      "current_price": 1424.07
+      "current_price": 1428.54
     },
     {
       "symbol": "CF",
@@ -631,7 +631,7 @@
           "url": "https://finnhub.io/api/news?id=1e11e4d062a6c81ed50a180a7b048efcaae27215553c83cf8bf56bcf0c09a640"
         }
       ],
-      "current_price": 120.31
+      "current_price": 117.76
     },
     {
       "symbol": "TRV",
@@ -731,7 +731,7 @@
           "url": "https://finnhub.io/api/news?id=a0d43b3eb4a909a4aac44c3d968497747a467d227e9de03170793573844b8eb5"
         }
       ],
-      "current_price": 407.72
+      "current_price": 408.73
     },
     {
       "symbol": "OKTA",
@@ -831,7 +831,7 @@
           "url": "https://finnhub.io/api/news?id=efd9cf281a220f34d61c97ded5343bc720ed8ce8d8deca9e07e73b6b61b21f7f"
         }
       ],
-      "current_price": 228.41
+      "current_price": 208.74
     },
     {
       "symbol": "TXN",
@@ -931,7 +931,7 @@
           "url": "https://finnhub.io/api/news?id=80987123707678f8d85672c943852c0a2bae0ba0ce0746daf80e844295a77b96"
         }
       ],
-      "current_price": 282.19
+      "current_price": 274.31
     },
     {
       "symbol": "AMGN",
@@ -1031,7 +1031,7 @@
           "url": "https://finnhub.io/api/news?id=1f4ddf93f72ec9ed873e04d768ab7c043cd9bd1b3872053b479dddd7a69c2d81"
         }
       ],
-      "current_price": 485.35
+      "current_price": 481.26
     },
     {
       "symbol": "COP",
@@ -1131,7 +1131,7 @@
           "url": "https://finnhub.io/api/news?id=6aef11bebcde4fcb7750ddee5a63a7c005eeefb5013582d973bc6be357208f4e"
         }
       ],
-      "current_price": 137.33
+      "current_price": 136.01
     },
     {
       "symbol": "CVX",
@@ -1231,7 +1231,7 @@
           "url": "https://finnhub.io/api/news?id=0bc86a6296fbaf7b543a25a4218dfad5db9f7276ee93a1ad322f21f8f64a8137"
         }
       ],
-      "current_price": 212.31
+      "current_price": 212.02
     },
     {
       "symbol": "HST",
@@ -1283,7 +1283,7 @@
           "url": "https://finnhub.io/api/news?id=d97e56058fcbf17512545a5f5828c57894a0562b81acced833182f0a76dc05d5"
         }
       ],
-      "current_price": 25.8
+      "current_price": 25.85
     },
     {
       "symbol": "VTRS",
@@ -1375,7 +1375,7 @@
           "url": "https://finnhub.io/api/news?id=83e6ec74e5fc25943e2d6bb58823eb2dbfb2e6c4c3c3e9f7e5607a9c82cc3cf7"
         }
       ],
-      "current_price": 20.46
+      "current_price": 20.5
     },
     {
       "symbol": "BMY",
@@ -1475,7 +1475,7 @@
           "url": "https://finnhub.io/api/news?id=b211a4f6d5dbed2436244f975b404d6b8c405d9e7751d4fb9ac86d105b95e522"
         }
       ],
-      "current_price": 64.88
+      "current_price": 64.69
     },
     {
       "symbol": "MO",
@@ -1575,7 +1575,7 @@
           "url": "https://finnhub.io/api/news?id=f14c545e3818109cfdfcf3de30f903f451888a26ff244913bf1c3e2471401a45"
         }
       ],
-      "current_price": 79.28
+      "current_price": 79.22
     },
     {
       "symbol": "RVTY",
@@ -1651,7 +1651,7 @@
           "url": "https://finnhub.io/api/news?id=b6cb8d9de5bb1e5e6f2e552c4b7d32b1282c18ca318029afc413ff18822e28c7"
         }
       ],
-      "current_price": 157.53
+      "current_price": 157.26
     },
     {
       "symbol": "PFE",
@@ -1751,7 +1751,7 @@
           "url": "https://finnhub.io/api/news?id=d8c218fca883325692322049400decfc772948b1ce4f4770f74c0f7468b4641a"
         }
       ],
-      "current_price": 28.86
+      "current_price": 28.92
     },
     {
       "symbol": "MRNA",
@@ -1851,7 +1851,7 @@
           "url": "https://finnhub.io/api/news?id=ac8da5c08c5185f60a83910900f13f50f49cbcbf84f10fbec288a06508dc61df"
         }
       ],
-      "current_price": 253.34
+      "current_price": 258.39
     },
     {
       "symbol": "GRMN",
@@ -1951,7 +1951,7 @@
           "url": "https://finnhub.io/api/news?id=2d68d518a5b34a39d403bf803d16306540d15c2feea1e1427f398ee48de529ce"
         }
       ],
-      "current_price": 290.02
+      "current_price": 286.69
     },
     {
       "symbol": "SWK",
@@ -2051,7 +2051,7 @@
           "url": "https://finnhub.io/api/news?id=8402c522dd8be95efaaa9080e317d2abfae794b80156381aeca7d813bcf93fa4"
         }
       ],
-      "current_price": 109.58
+      "current_price": 109.94
     }
   ]
 }
