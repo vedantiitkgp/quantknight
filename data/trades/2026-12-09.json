@@ -4,8 +4,8 @@
   "entries": [],
   "exits": [],
   "realized_pnl": 0.0,
-  "unrealized_pnl": 611.66,
+  "unrealized_pnl": -167.49,
   "daily_pnl": 0.0,
-  "cumulative_pnl": -13986.76,
-  "total_equity": 136013.24
+  "cumulative_pnl": -14765.91,
+  "total_equity": 135234.09
 }
