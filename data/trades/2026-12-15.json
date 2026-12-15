@@ -2,10 +2,132 @@
   "date": "2026-12-15",
   "runs": [],
   "entries": [],
-  "exits": [],
-  "realized_pnl": 0.0,
+  "exits": [
+    {
+      "symbol": "MRK",
+      "direction": "LONG",
+      "shares": 50,
+      "entry_price": 146.96,
+      "exit_price": 136.3706,
+      "pnl_dollars": -529.47,
+      "pnl_pct": -7.21,
+      "reason": "stop-loss hit",
+      "close_date": "2026-12-15"
+    },
+    {
+      "symbol": "APA",
+      "direction": "LONG",
+      "shares": 141,
+      "entry_price": 47.6,
+      "exit_price": 39.2,
+      "pnl_dollars": -1184.4,
+      "pnl_pct": -17.65,
+      "reason": "stop-loss hit",
+      "close_date": "2026-12-15"
+    },
+    {
+      "symbol": "EOG",
+      "direction": "LONG",
+      "shares": 44,
+      "entry_price": 152.65,
+      "exit_price": 137.8,
+      "pnl_dollars": -653.4,
+      "pnl_pct": -9.73,
+      "reason": "stop-loss hit",
+      "close_date": "2026-12-15"
+    },
+    {
+      "symbol": "CF",
+      "direction": "LONG",
+      "shares": 56,
+      "entry_price": 120.45,
+      "exit_price": 108.832,
+      "pnl_dollars": -650.61,
+      "pnl_pct": -9.65,
+      "reason": "stop-loss hit",
+      "close_date": "2026-12-15"
+    },
+    {
+      "symbol": "TRV",
+      "direction": "LONG",
+      "shares": 16,
+      "entry_price": 400.06,
+      "exit_price": 375.445,
+      "pnl_dollars": -393.84,
+      "pnl_pct": -6.15,
+      "reason": "stop-loss hit",
+      "close_date": "2026-12-15"
+    },
+    {
+      "symbol": "OKTA",
+      "direction": "LONG",
+      "shares": 32,
+      "entry_price": 206.28,
+      "exit_price": 195.81,
+      "pnl_dollars": -335.04,
+      "pnl_pct": -5.08,
+      "reason": "stop-loss hit",
+      "close_date": "2026-12-15"
+    },
+    {
+      "symbol": "COP",
+      "direction": "LONG",
+      "shares": 48,
+      "entry_price": 140.0,
+      "exit_price": 124.995,
+      "pnl_dollars": -720.24,
+      "pnl_pct": -10.72,
+      "reason": "stop-loss hit",
+      "close_date": "2026-12-15"
+    },
+    {
+      "symbol": "CVX",
+      "direction": "LONG",
+      "shares": 31,
+      "entry_price": 217.625,
+      "exit_price": 195.76,
+      "pnl_dollars": -677.82,
+      "pnl_pct": -10.05,
+      "reason": "stop-loss hit",
+      "close_date": "2026-12-15"
+    },
+    {
+      "symbol": "BMY",
+      "direction": "LONG",
+      "shares": 107,
+      "entry_price": 63.0285,
+      "exit_price": 53.935,
+      "pnl_dollars": -973.0,
+      "pnl_pct": -14.43,
+      "reason": "stop-loss hit",
+      "close_date": "2026-12-15"
+    },
+    {
+      "symbol": "PFE",
+      "direction": "LONG",
+      "shares": 235,
+      "entry_price": 28.7497,
+      "exit_price": 26.8213,
+      "pnl_dollars": -453.17,
+      "pnl_pct": -6.71,
+      "reason": "stop-loss hit",
+      "close_date": "2026-12-15"
+    },
+    {
+      "symbol": "SWK",
+      "direction": "LONG",
+      "shares": 17,
+      "entry_price": 110.99,
+      "exit_price": 97.985,
+      "pnl_dollars": -221.08,
+      "pnl_pct": -11.72,
+      "reason": "stop-loss hit",
+      "close_date": "2026-12-15"
+    }
+  ],
+  "realized_pnl": -6792.07,
   "unrealized_pnl": -7833.8,
   "daily_pnl": 0.0,
-  "cumulative_pnl": -22432.22,
+  "cumulative_pnl": -29224.29,
   "total_equity": 127567.78
 }
