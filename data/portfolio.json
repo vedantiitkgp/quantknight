@@ -1,9 +1,9 @@
 {
   "total_capital": 150000.0,
   "cash": 68935.79,
-  "total_equity": 127907.29,
-  "cumulative_pnl": -22092.71,
-  "as_of": "2026-12-17T21:04:31.419520",
+  "total_equity": 127902.19,
+  "cumulative_pnl": -22097.81,
+  "as_of": "2026-12-17T22:43:19.269132",
   "positions": [
     {
       "symbol": "NUE",
@@ -103,7 +103,7 @@
           "url": "https://finnhub.io/api/news?id=286910500e3b67b70960c05cc1a786afec86422fe14992353fe353fbbcdc16a2"
         }
       ],
-      "current_price": 253.78
+      "current_price": 253.73
     },
     {
       "symbol": "HAS",
@@ -303,7 +303,7 @@
           "url": "https://finnhub.io/api/news?id=06b0439485649409b1761ff712ade8b9c4e50a76e4a6a9bdf4829b90eeeefb35"
         }
       ],
-      "current_price": 1325.75
+      "current_price": 1325.0
     },
     {
       "symbol": "TXN",
@@ -695,7 +695,7 @@
           "url": "https://finnhub.io/api/news?id=f14c545e3818109cfdfcf3de30f903f451888a26ff244913bf1c3e2471401a45"
         }
       ],
-      "current_price": 75.77
+      "current_price": 75.76
     },
     {
       "symbol": "RVTY",
@@ -771,7 +771,7 @@
           "url": "https://finnhub.io/api/news?id=b6cb8d9de5bb1e5e6f2e552c4b7d32b1282c18ca318029afc413ff18822e28c7"
         }
       ],
-      "current_price": 157.64
+      "current_price": 157.59
     },
     {
       "symbol": "MRNA",
@@ -971,7 +971,7 @@
           "url": "https://finnhub.io/api/news?id=2d68d518a5b34a39d403bf803d16306540d15c2feea1e1427f398ee48de529ce"
         }
       ],
-      "current_price": 273.11
+      "current_price": 273.16
     }
   ]
 }
