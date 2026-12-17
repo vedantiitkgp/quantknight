@@ -16,8 +16,8 @@
     }
   ],
   "realized_pnl": -439.9,
-  "unrealized_pnl": 0.0,
+  "unrealized_pnl": -262.33,
   "daily_pnl": 0.0,
-  "cumulative_pnl": -24722.83,
-  "total_equity": 125717.07
+  "cumulative_pnl": -22092.71,
+  "total_equity": 127907.29
 }
