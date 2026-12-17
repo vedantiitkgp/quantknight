@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-17",
+  "runs": [],
+  "entries": [],
+  "exits": [
+    {
+      "symbol": "HST",
+      "direction": "LONG",
+      "shares": 265,
+      "entry_price": 25.485,
+      "exit_price": 23.825,
+      "pnl_dollars": -439.9,
+      "pnl_pct": -6.51,
+      "reason": "stop-loss hit",
+      "close_date": "2026-12-17"
+    }
+  ],
+  "realized_pnl": -439.9,
+  "unrealized_pnl": 0.0,
+  "daily_pnl": 0.0,
+  "cumulative_pnl": -24722.83,
+  "total_equity": 125717.07
+}

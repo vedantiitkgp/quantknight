@@ -1,9 +1,9 @@
 {
   "total_capital": 150000.0,
-  "cash": 62622.16,
+  "cash": 68935.79,
   "total_equity": 125717.07,
-  "cumulative_pnl": -24282.93,
-  "as_of": "2026-12-17T01:35:40.329229",
+  "cumulative_pnl": -24722.83,
+  "as_of": "2026-12-17T18:37:12.144222",
   "positions": [
     {
       "symbol": "NUE",
@@ -506,58 +506,6 @@
       "current_price": 464.08
     },
     {
-      "symbol": "HST",
-      "direction": "LONG",
-      "trade_type": "swing",
-      "shares": 265,
-      "entry_price": 25.485,
-      "stop_loss": 24.3,
-      "target": 27.26,
-      "entry_date": "2026-12-02",
-      "entry_time": "15:39",
-      "composite_score": 64.26157407407408,
-      "verdict": "WATCH",
-      "reason": "SEPA_PULLBACK setup, score 64.3, RSI 57, EPS growth -57%",
-      "bull_thesis": "",
-      "bear_risks": "",
-      "full_memo": "",
-      "full_news": [
-        {
-          "headline": "Host Hotels vs VICI: Which Hospitality REIT Is the Better Buy?",
-          "summary": "HST benefits from rising RevPAR and stronger hotel EBITDA, while VICI offers predictable lease income and AFFO growth, despite tenant concentration and refinancing risks.",
-          "sentiment": 0.921,
-          "source": "Finnhub",
-          "published": "2026-11-30",
-          "url": "https://finnhub.io/api/news?id=28bd1ce3694f6f75a4753deea782fde02d7617ea6229b8c2f347db6b3386bfb6"
-        },
-        {
-          "headline": "Top Research Reports for Chevron, Lam Research & BlackRock",
-          "summary": "Today's top research reports highlight Chevron's upstream expansion, Lam Research's AI-driven opportunities and BlackRock's growing presence in private markets.",
-          "sentiment": 0.803,
-          "source": "Finnhub",
-          "published": "2026-12-01",
-          "url": "https://finnhub.io/api/news?id=da157a12a5cd4bec2ad5b98d7f46a3477f88fa104771408d295292c134fe5dd2"
-        },
-        {
-          "headline": "Truist Securities Maintains Buy on Host Hotels & Resorts, Raises Price Target to $29",
-          "summary": "Truist Securities  analyst Patrick Scholes   maintains Host Hotels &amp; Resorts (NASDAQ:HST) with a Buy and raises the price target from $27 to $29.",
-          "sentiment": 0.78,
-          "source": "Finnhub",
-          "published": "2026-12-01",
-          "url": "https://finnhub.io/api/news?id=072f6c8868119ac6fde665a4cc6e094b18a88a2fe00629e30937d91e78b8fcf4"
-        },
-        {
-          "headline": "HST or PSA: Which Is the Better Value Stock Right Now?",
-          "summary": "HST vs. PSA: Which Stock Is the Better Value Option?",
-          "sentiment": 0.013,
-          "source": "Finnhub",
-          "published": "2026-11-27",
-          "url": "https://finnhub.io/api/news?id=d97e56058fcbf17512545a5f5828c57894a0562b81acced833182f0a76dc05d5"
-        }
-      ],
-      "current_price": 24.02
-    },
-    {
       "symbol": "VTRS",
       "direction": "LONG",
       "trade_type": "swing",
@@ -831,7 +779,7 @@
       "trade_type": "swing",
       "shares": 28,
       "entry_price": 236.11,
-      "stop_loss": 200.03,
+      "stop_loss": 236.11,
       "target": 290.23,
       "entry_date": "2026-12-03",
       "entry_time": "16:09",
