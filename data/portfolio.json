@@ -1,9 +1,9 @@
 {
   "total_capital": 150000.0,
   "cash": 68935.79,
-  "total_equity": 128082.79,
-  "cumulative_pnl": -21917.21,
-  "as_of": "2026-12-18T21:03:02.909472",
+  "total_equity": 128085.33,
+  "cumulative_pnl": -21914.67,
+  "as_of": "2026-12-18T22:42:28.155800",
   "positions": [
     {
       "symbol": "NUE",
@@ -103,7 +103,7 @@
           "url": "https://finnhub.io/api/news?id=286910500e3b67b70960c05cc1a786afec86422fe14992353fe353fbbcdc16a2"
         }
       ],
-      "current_price": 266.65
+      "current_price": 266.66
     },
     {
       "symbol": "HAS",
@@ -303,7 +303,7 @@
           "url": "https://finnhub.io/api/news?id=06b0439485649409b1761ff712ade8b9c4e50a76e4a6a9bdf4829b90eeeefb35"
         }
       ],
-      "current_price": 1315.88
+      "current_price": 1315.0
     },
     {
       "symbol": "TXN",
@@ -771,7 +771,7 @@
           "url": "https://finnhub.io/api/news?id=b6cb8d9de5bb1e5e6f2e552c4b7d32b1282c18ca318029afc413ff18822e28c7"
         }
       ],
-      "current_price": 157.98
+      "current_price": 158.05
     },
     {
       "symbol": "MRNA",
@@ -971,7 +971,7 @@
           "url": "https://finnhub.io/api/news?id=2d68d518a5b34a39d403bf803d16306540d15c2feea1e1427f398ee48de529ce"
         }
       ],
-      "current_price": 274.39
+      "current_price": 274.54
     }
   ]
 }
